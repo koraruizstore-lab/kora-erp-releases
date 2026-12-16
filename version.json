@@ -1,0 +1,10 @@
+{
+  "version": "0.1.5.7",
+  "minRequiredVersion": "0.1.5.7",
+  "mandatory": false,
+  "releaseDate": "2026-12-16",
+  "notes": "Kora ERP 2.0 v0.1.5.7 — Canal oficial de lanzamientos nativos Windows (.exe) y Android (.apk).",
+  "downloadUrl": "",
+  "downloadUrlWindows": "",
+  "downloadUrlAndroid": ""
+}
