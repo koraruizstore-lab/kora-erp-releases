@@ -1,10 +1,18 @@
 {
-  "version": "0.1.5.7",
-  "minRequiredVersion": "0.1.5.7",
+  "version": "0.1.6.1",
+  "minRequiredVersion": "0.1.5.0",
   "mandatory": false,
-  "releaseDate": "2026-12-16",
-  "notes": "Kora ERP 2.0 v0.1.5.7 — Canal oficial de lanzamientos nativos Windows (.exe) y Android (.apk).",
-  "downloadUrl": "",
-  "downloadUrlWindows": "",
-  "downloadUrlAndroid": ""
+  "releasedAt": "2026-12-17T16:45:00Z",
+  "title": "Kora ERP 2.0 v0.1.6.1 — Hotfix Sentry JAVASCRIPT-REACT-4 (Atajos de Teclado)",
+  "changelog": [
+    "Corrección de error Sentry JAVASCRIPT-REACT-4: protección contra eventos keydown sin propiedad key (autocompletado / teclas especiales) en listeners globales de App.tsx y CommandSearchModal.tsx.",
+    "Splash nativo oscuro con logo oficial verde K en Android (.apk) y Windows (.exe), sin pantallazo blanco y con duración mínima de 3 segundos.",
+    "Topología de Red y Terminales reorganizada: estaciones y periféricos de red colapsados por defecto, con el Diagrama de Conexión al final y colapsado.",
+    "Soporte estricto de Safe-Area en Android (.apk) para Header, Sidebar móvil y vistas con scroll sin solapamiento con las barras del sistema.",
+    "Corrección definitiva del cambio de tema Oscuro ↔ Claro en Android WebView sin sobrescritura por prefers-color-scheme.",
+    "Configuración directa de Gateway LAN desde la pantalla de Login y soporte de tráfico HTTP local en Android."
+  ],
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.1",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.1/Kora-ERP-2.0-v0.1.6.1-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.1/Kora-ERP-2.0-v0.1.6.1.apk"
 }
