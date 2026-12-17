@@ -1,16 +1,16 @@
 {
-    "version":  "0.1.6.3",
-    "minRequiredVersion":  "0.1.5.0",
-    "mandatory":  false,
-    "releasedAt":  "2026-12-17T19:06:02Z",
-    "title":  "Kora ERP 2.0 v0.1.6.3 — Hidratación Cloud en instalación nueva (Empresa, Sucursal y usuarios reales)",
-    "changelog":  [
-                      "Corregido bloqueante: en instalación nueva (.exe/.apk) con Firestore Cloud los selectores Empresa y Sucursal aparecían vacíos y los usuarios reales no podían ingresar (\"@admin no existe en la empresa seleccionada\").",
-                      "La descarga de empresas, sucursales y usuarios desde Firestore ya no se aborta si falla Auth Anónimo (continúa si las reglas permiten lectura), descubre empresas por listado raíz, collectionGroup e IDs conocidos, y reintenta hasta 3 veces.",
-                      "Una descarga con 0 documentos se trata como fallo (con mensaje claro de sincronización) en vez de éxito silencioso; el Login rehidrata también cuando faltan empresas locales.",
-                      "La protección contra la clave por defecto 1234 en instancias Cloud se mantiene sin ocultar ni bloquear a los usuarios reales de la nube."
-                  ],
-    "downloadUrl":  "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.3",
-    "downloadUrlWindows":  "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.3/Kora-ERP-2.0-v0.1.6.3-Setup.exe",
-    "downloadUrlAndroid":  "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.3/Kora-ERP-2.0-v0.1.6.3.apk"
+  "version": "0.1.6.4",
+  "minRequiredVersion": "0.1.5.0",
+  "mandatory": true,
+  "releasedAt": "2026-12-17T20:00:00Z",
+  "title": "Kora ERP 2.0 v0.1.6.4 — Autodescubrimiento LAN Android, OTA obligatoria pre-Login y aviso urgente en Notificaciones",
+  "changelog": [
+    "Autodescubrimiento LAN automático en Android (.apk) vía cliente HTTP nativo (CapacitorHttp) y escaneo de subred Wi-Fi en puerto 5173 (KoraNetPlugin), independiente de Firebase.",
+    "Eliminado el enlace y diálogo manual \"Config\" junto al indicador LAN en la pantalla de Login.",
+    "Flujo OTA obligatorio antes del Login: si existe actualización disponible sin sesión iniciada, bloquea el acceso hasta actualizar. En sesión activa no interrumpe al usuario y envía un aviso urgente con indicador rápido en la campanita de Notificaciones.",
+    "Manejo resiliente de auth/api-key-not-valid en Firebase Auth Anónimo con caché de fallo permanente y sin bloquear la presencia LAN ni la hidratación Cloud."
+  ],
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.4",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.4/Kora-ERP-2.0-v0.1.6.4-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.4/Kora-ERP-2.0-v0.1.6.4.apk"
 }
