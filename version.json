@@ -1,18 +1,16 @@
 {
-  "version": "0.1.6.2",
-  "minRequiredVersion": "0.1.5.0",
-  "mandatory": false,
-  "releasedAt": "2026-12-17T18:15:00Z",
-  "title": "Kora ERP 2.0 v0.1.6.2 — Seguridad Cloud, Gateway LAN Integrado, Tema Android y OTA",
-  "changelog": [
-    "Seguridad Firestore Cloud: prohibida la siembra y el acceso con clave por defecto 1234 en empresas vinculadas a la nube; hidratación automática de usuarios desde Firestore en Login y persistencia autoritativa de contraseñas en Forzar Sincronización Delta.",
-    "Gateway LAN 100 % automático integrado en Rust dentro de Kora ERP 2.0.exe (puerto 5173 sin depender de iniciar-kora.bat) con autodescubrimiento de IP en la red Wi-Fi vía Firestore para terminales Android.",
-    "Tema Claro ↔ Oscuro corregido definitivamente en Android (.apk) bloqueando Force Dark / Algorithmic Darkening del WebView con color-scheme: only light y configuración nativa en MainActivity.",
-    "Auto-actualización OTA corregida (eliminado Failed to fetch por preflight CORS en raw.githubusercontent.com, CSP en Tauri, fallback nativo y registro de errores OTA con nivel ERROR en Logs Técnicos).",
-    "Splash Screen sin destellos blancos ni parpadeo de ícono previo en Windows (.exe) y Android (.apk), con transición suave hacia el Login.",
-    "Verificación y blindaje completo contra Sentry JAVASCRIPT-REACT-4 en todos los listeners globales de teclado y filtros de búsqueda (.toLowerCase())."
-  ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.2",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.2/Kora-ERP-2.0-v0.1.6.2-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.2/Kora-ERP-2.0-v0.1.6.2.apk"
+    "version":  "0.1.6.3",
+    "minRequiredVersion":  "0.1.5.0",
+    "mandatory":  false,
+    "releasedAt":  "2026-12-17T19:06:02Z",
+    "title":  "Kora ERP 2.0 v0.1.6.3 — Hidratación Cloud en instalación nueva (Empresa, Sucursal y usuarios reales)",
+    "changelog":  [
+                      "Corregido bloqueante: en instalación nueva (.exe/.apk) con Firestore Cloud los selectores Empresa y Sucursal aparecían vacíos y los usuarios reales no podían ingresar (\"@admin no existe en la empresa seleccionada\").",
+                      "La descarga de empresas, sucursales y usuarios desde Firestore ya no se aborta si falla Auth Anónimo (continúa si las reglas permiten lectura), descubre empresas por listado raíz, collectionGroup e IDs conocidos, y reintenta hasta 3 veces.",
+                      "Una descarga con 0 documentos se trata como fallo (con mensaje claro de sincronización) en vez de éxito silencioso; el Login rehidrata también cuando faltan empresas locales.",
+                      "La protección contra la clave por defecto 1234 en instancias Cloud se mantiene sin ocultar ni bloquear a los usuarios reales de la nube."
+                  ],
+    "downloadUrl":  "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.3",
+    "downloadUrlWindows":  "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.3/Kora-ERP-2.0-v0.1.6.3-Setup.exe",
+    "downloadUrlAndroid":  "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.3/Kora-ERP-2.0-v0.1.6.3.apk"
 }
