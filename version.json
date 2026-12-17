@@ -1,16 +1,17 @@
 {
-  "version": "0.1.6.4",
+  "version": "0.1.6.5",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-17T20:00:00Z",
-  "title": "Kora ERP 2.0 v0.1.6.4 — Autodescubrimiento LAN Android, OTA obligatoria pre-Login y aviso urgente en Notificaciones",
+  "releasedAt": "2026-12-17T22:00:00Z",
+  "title": "Kora ERP 2.0 v0.1.6.5 — OTA Windows sin bucle, Modal limpio, Android sin beforeunload, LAN offline rápido y gracia 3x para clave 1234",
   "changelog": [
-    "Autodescubrimiento LAN automático en Android (.apk) vía cliente HTTP nativo (CapacitorHttp) y escaneo de subred Wi-Fi en puerto 5173 (KoraNetPlugin), independiente de Firebase.",
-    "Eliminado el enlace y diálogo manual \"Config\" junto al indicador LAN en la pantalla de Login.",
-    "Flujo OTA obligatorio antes del Login: si existe actualización disponible sin sesión iniciada, bloquea el acceso hasta actualizar. En sesión activa no interrumpe al usuario y envía un aviso urgente con indicador rápido en la campanita de Notificaciones.",
-    "Manejo resiliente de auth/api-key-not-valid en Firebase Auth Anónimo con caché de fallo permanente y sin bloquear la presencia LAN ni la hidratación Cloud."
+    "Windows (Tauri): al actualizar OTA se guarda la instantánea preventiva SHA-256, se abre el instalador .exe en el navegador externo predeterminado y la aplicación se cierra automáticamente (~1s después) para una instalación NSIS limpia sin bucles.",
+    "Modal OTA obligatorio simplificado: eliminado el botón confuso Descargar Copia (.json) y ocultado el botón de cierre (X) antes de iniciar sesión.",
+    "Android (Capacitor): la apertura del instalador .apk se realiza vía Intent externo nativo (KoraNet.openExternalUrl) sin disparar el aviso beforeunload del WebView.",
+    "Detección rápida de cierre LAN sin consumo Firestore: Windows emite aviso local offline (HTTP 503 + broadcast UDP) al cerrar y Android ejecuta health-check local ligero en puerto 5173 mientras Login está visible.",
+    "Política de gracia de 3 accesos para clave inicial 1234 en Firestore Cloud: permite los primeros 3 ingresos con advertencia progresiva (1/3, 2/3, 3/3), bloquea en el 4to acceso si no se cambia y reinicia el contador al establecer una contraseña real."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.4",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.4/Kora-ERP-2.0-v0.1.6.4-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.4/Kora-ERP-2.0-v0.1.6.4.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.5",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.5/Kora-ERP-2.0-v0.1.6.5-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.5/Kora-ERP-2.0-v0.1.6.5.apk"
 }
