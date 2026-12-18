@@ -1,15 +1,17 @@
 {
-  "version": "0.1.6.6",
+  "version": "0.1.6.7",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-17T23:00:00Z",
-  "title": "Kora ERP 2.0 v0.1.6.6 — Aviso unificado de clave 1234 y rotación fija Vertical ↔ Horizontal en Android",
+  "releasedAt": "2026-12-18T15:00:00Z",
+  "title": "Kora ERP 2.0 v0.1.6.7 — Estabilidad móvil, topología de red real y mejoras de actualización",
   "changelog": [
-    "Aviso unificado de clave inicial 1234: eliminado el modal central duplicado; ahora la notificación superior nativa muestra el contador exacto (Advertencia X de 3), la regla de bloqueo tras el 3er acceso en Firestore Cloud y un botón directo a Mi Seguridad.",
-    "Orientación fija en Android (Vertical ↔ Horizontal): nuevo botón en la barra superior (vía KoraNet.setScreenOrientation) para alternar la pantalla con un toque sin activar la rotación automática de Android.",
-    "Configuración y persistencia local: interruptor en Configuración → Perfiles & Módulos para habilitar o deshabilitar el botón de orientación por dispositivo y guardado automático en localStorage de la última orientación elegida."
+    "Topología de Red y Terminales en vivo: eliminados los registros inactivos o antiguos, identificación clara del usuario activo en cada estación, actualización en tiempo real de terminales conectados y verificación real de impresoras de red.",
+    "Actualizaciones en Android: descarga directa y única de la nueva versión sin descargas duplicadas y mensajes claros para el usuario final.",
+    "Notificaciones de tasa BCV: eliminados los avisos duplicados cuando operan varios dispositivos a la vez.",
+    "Sesión continua en Android: la sesión se mantiene activa al bloquear la pantalla o cambiar de aplicación durante el turno de trabajo.",
+    "Pantalla de inicio de sesión optimizada: siempre legible y completa en teléfonos Android sin importar la orientación seleccionada dentro de la aplicación."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.6",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.6/Kora-ERP-2.0-v0.1.6.6-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.6/Kora-ERP-2.0-v0.1.6.6.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.7",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.7/Kora-ERP-2.0-v0.1.6.7-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.7/Kora-ERP-2.0-v0.1.6.7.apk"
 }
