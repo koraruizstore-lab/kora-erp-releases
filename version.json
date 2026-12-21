@@ -1,15 +1,16 @@
 {
-  "version": "0.1.7.0",
+  "version": "0.1.7.1",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-21T15:30:00Z",
-  "title": "Kora ERP 2.0 v0.1.7.0 — Actualizaciones sin interrupciones y semáforo de red",
+  "releasedAt": "2026-12-21T16:15:00Z",
+  "title": "Kora ERP 2.0 v0.1.7.1 — Clientes Exclusivos, Al Mayor / Al Detal y mejoras QA",
   "changelog": [
-    "Actualizaciones sin interrupciones con sesión abierta: si ya estás trabajando, el sistema solo avisa en la campanita superior con un parpadeo extra y nunca bloquea la pantalla. Si abres el aviso manualmente, siempre podrás cerrarlo con 'Más tarde'. El bloqueo obligatorio aplica únicamente en la pantalla de inicio de sesión.",
-    "Semáforo de señal en Topología de Red: ahora solo se muestra en verde cuando la estación está 'En línea ahora', y cambia a naranja/ámbar cuando la última señal fue hace 1 o 2 minutos, manteniendo la limpieza automática de sesiones inactivas.",
-    "Actualizaciones en Android más confiables: mejor manejo de descargas en pausa, verificación real de existencia del archivo antes de instalar, protección contra toques repetidos, botón de rescate 'Abrir Descargas' y re-evaluación automática del permiso al volver de Ajustes."
+    "Nuevo apartado de Clientes Exclusivos (sin colecciones nuevas): alta/edición manual, carga masiva desde Excel/CSV o lista pegada por cédula normalizada (sin duplicar ni perder saldo CxC), descuento general o individual y dos interruptores independientes (cualquier método de pago y acumulación con descuento en divisas).",
+    "Modalidad Al Detal / Al Mayor con selector rápido en Caja (POS) y Preórdenes, porcentaje de descuento Al Mayor editable desde Configuración, búsqueda rápida por cédula tolerante a solo dígitos y trazabilidad completa en comprobantes y reportes.",
+    "Mejoras QA en actualizaciones: botón visible 'X' para cerrar el aviso cuando hay sesión activa, y en Android validación previa del permiso de instalación con detección automática de archivo listo en Descargas al volver a la app (sin pantalla negra ni re-descargas).",
+    "Almacén y Kardex: bloqueo de eliminación si hay stock/movimientos, saneamiento automático seguro de registros huérfanos hacia Almacén Principal y menú desplegable flotante por encima de la tabla para asignar almacén y ubicación sin alterar el diseño."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.0",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.0/Kora-ERP-2.0-v0.1.7.0-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.0/Kora-ERP-2.0-v0.1.7.0.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.1",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.1/Kora-ERP-2.0-v0.1.7.1-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.1/Kora-ERP-2.0-v0.1.7.1.apk"
 }
