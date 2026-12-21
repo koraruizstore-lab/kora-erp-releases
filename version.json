@@ -1,16 +1,16 @@
 {
-  "version": "0.1.7.1",
+  "version": "0.1.7.2",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-21T16:15:00Z",
-  "title": "Kora ERP 2.0 v0.1.7.1 — Clientes Exclusivos, Al Mayor / Al Detal y mejoras QA",
+  "releasedAt": "2026-12-21T17:15:00Z",
+  "title": "Kora ERP 2.0 v0.1.7.2 — Binance USDT/USDC, IGTF opcional, Cierre Discriminado y ajustes QA",
   "changelog": [
-    "Nuevo apartado de Clientes Exclusivos (sin colecciones nuevas): alta/edición manual, carga masiva desde Excel/CSV o lista pegada por cédula normalizada (sin duplicar ni perder saldo CxC), descuento general o individual y dos interruptores independientes (cualquier método de pago y acumulación con descuento en divisas).",
-    "Modalidad Al Detal / Al Mayor con selector rápido en Caja (POS) y Preórdenes, porcentaje de descuento Al Mayor editable desde Configuración, búsqueda rápida por cédula tolerante a solo dígitos y trazabilidad completa en comprobantes y reportes.",
-    "Mejoras QA en actualizaciones: botón visible 'X' para cerrar el aviso cuando hay sesión activa, y en Android validación previa del permiso de instalación con detección automática de archivo listo en Descargas al volver a la app (sin pantalla negra ni re-descargas).",
-    "Almacén y Kardex: bloqueo de eliminación si hay stock/movimientos, saneamiento automático seguro de registros huérfanos hacia Almacén Principal y menú desplegable flotante por encima de la tabla para asignar almacén y ubicación sin alterar el diseño."
+    "Nueva modalidad de pago Binance (USDT / USDC) en POS, Abonos CxC y Reportes X/Z con paridad 1:1 USD y conversión exacta en Bolívares usando tasaUsd / tasaEur cuando la empresa opera en EUR. Reversión exacta de acumuladores al anular ventas o abonos.",
+    "IGTF (3%) ahora viene apagado por defecto para nuevas empresas y es activable/desactivable desde Configuración según condición fiscal (ej. Sujeto Pasivo Especial), aplicando el 3% sobre efectivo divisas, Zelle y Binance cuando está activo.",
+    "Nuevo Arqueo Discriminado por Método y Moneda en Cierre de Caja (separando explícitamente Binance USDT y Binance USDC) con columnas Sistema, Contado/Declarado editable y Diferencia, exportación Excel y propagación a Reportes X/Z y Mix de Formas de Pago del Dashboard. Respeta estrictamente el Modo Caja Ciega.",
+    "Ajustes QA v0.1.7.1: eliminada duplicidad de Clientes Exclusivos en Configuración (fuente única en Clientes y CxC), bloqueado el descuento manual libre en POS (solo descuentos preconfigurados o excepción de Administrador) y activación automática de Al Mayor por cantidad mínima sin interrumpir al escanear, exigiendo una única autorización al facturar (F9)."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.1",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.1/Kora-ERP-2.0-v0.1.7.1-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.1/Kora-ERP-2.0-v0.1.7.1.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.2",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.2/Kora-ERP-2.0-v0.1.7.2-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.2/Kora-ERP-2.0-v0.1.7.2.apk"
 }
