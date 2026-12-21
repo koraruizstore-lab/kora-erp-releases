@@ -1,17 +1,14 @@
 {
-  "version": "0.1.7.3",
+  "version": "0.1.7.4",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-21T18:00:00Z",
-  "title": "Kora ERP 2.0 v0.1.7.3 — Limpieza POS Retail, Papelera Admin y Descuentos Centralizados",
+  "releasedAt": "2026-12-21T19:00:00Z",
+  "title": "Kora ERP 2.0 v0.1.7.4 — Actualización automática en Windows y limpieza de POS",
   "changelog": [
-    "Limpieza de Punto de Venta en modo Retail: F9 Totalizar y F8 Detalles ocultan controles y textos de Cocina/Restaurante cuando la empresa no tiene activo ese modo.",
-    "Nueva papelera en Lista de Espera / Por Cobrar visible y ejecutable exclusivamente para usuarios Administrador con confirmación previa y registro en auditoría.",
-    "Control de permisos reforzado en POS: el cambio manual de listas de precios (F5 Precio) queda restringido a Administrador, y Alt+N Nuevo se deshabilita cuando el carrito está vacío.",
-    "Todos los descuentos comerciales (Descuento diario por pago en divisas y Modalidad Al Mayor / Al Detal) se centralizan en Clientes y CxC dentro de la nueva pestaña Descuentos y Mayor, eliminando duplicidad en Configuración.",
-    "Nuevas reglas y excepciones por producto para Ventas Al Mayor: usar regla general, asignar porcentaje y/o cantidad mínima personalizada, o excluir productos para cobrarlos siempre Al Detal en POS y Preórdenes."
+    "Actualización automática en Windows mejorada: ahora descarga el instalador dentro de la aplicación mostrando progreso real de 0% a 100%, valida el archivo descargado y abre el asistente de instalación automáticamente al finalizar.",
+    "Eliminado por completo el botón, atajo de teclado y modal F5 Lista de Precios POS para todos los roles; los precios y descuentos se aplican automáticamente desde Clientes y CxC (Descuentos y Mayor, Clientes Exclusivos y Divisas)."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.3",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.3/Kora-ERP-2.0-v0.1.7.3-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.3/Kora-ERP-2.0-v0.1.7.3.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.4",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.4/Kora-ERP-2.0-v0.1.7.4-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.4/Kora-ERP-2.0-v0.1.7.4.apk"
 }
