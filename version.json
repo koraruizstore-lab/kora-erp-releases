@@ -1,17 +1,16 @@
 {
-  "version": "0.1.7.7",
+  "version": "0.1.7.8",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-21T21:30:00Z",
-  "title": "Kora ERP 2.0 v0.1.7.7 — Auditoría Visual, Modales, Zoom y Rediseño de Clientes y CxC",
+  "releasedAt": "2026-12-21T22:00:00Z",
+  "title": "Kora ERP 2.0 v0.1.7.8 — Consolidación de Auditoría Integral, Permisos y Estabilidad Final",
   "changelog": [
-    "Clientes y CxC: rediseño compacto con barras de herramientas en una sola fila, tarjetas alineadas sin espacio muerto y pestaña 'Descuentos y Ventas al Mayor' en 2 columnas visibles sin desplazamiento.",
-    "Excepciones de Ventas al Mayor por producto: nueva sección desplegable con edición directa en línea para ajustar descuentos, mínimos o exclusiones sin repetir búsquedas.",
-    "Preórdenes y Punto de Venta: cuadre visual exacto en Bolívares por renglón contra el total del carrito, insignias de Al Mayor completas sin recortes y cabecera sincronizada con la modalidad activa.",
-    "Almacén y Kardex: encabezado principal visible y filtrado inteligente de filas en cero tras traslados entre depósitos para evitar falsas alertas de agotado.",
-    "Modales, tarjetas y Zoom: corrección de anchos máximos reales en ventanas amplias (Estado de Cuenta, Vista Previa de Impresión y Almacenes), mayor contraste de fondo y estabilidad de diseño desde zoom mínimo hasta máximo."
+    "Clientes y CxC: protección con PIN de Supervisor al modificar reglas de Clientes Exclusivos, descuentos en divisas o excepciones de Ventas al Mayor cuando el perfil no tiene permiso de descuentos.",
+    "Consolidación Retail y Restaurante: verificación integral de preórdenes, vendedores, almacén por sucursal, comandas a cocina, recetas y cuadre exacto en Bolívares y divisas.",
+    "Almacén y Kardex: encabezado principal visible, filtrado inteligente de existencias en cero tras traslados entre depósitos y coherencia visual en ventanas y niveles de zoom.",
+    "Estabilidad multiplataforma: verificación consolidada de actualizaciones automáticas seguras en Windows y Android y regresión completa de todos los módulos."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.7",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.7/Kora-ERP-2.0-v0.1.7.7-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.7/Kora-ERP-2.0-v0.1.7.7.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.8",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.8/Kora-ERP-2.0-v0.1.7.8-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.8/Kora-ERP-2.0-v0.1.7.8.apk"
 }
