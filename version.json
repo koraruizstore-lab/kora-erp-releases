@@ -1,16 +1,15 @@
 {
-  "version": "0.1.6.9",
+  "version": "0.1.7.0",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-21T14:15:00Z",
-  "title": "Kora ERP 2.0 v0.1.6.9 — Actualizaciones más claras y estaciones conectadas al instante",
+  "releasedAt": "2026-12-21T15:30:00Z",
+  "title": "Kora ERP 2.0 v0.1.7.0 — Actualizaciones sin interrupciones y semáforo de red",
   "changelog": [
-    "Actualizaciones en Android más claras: ahora verás el progreso real de descarga dentro de la aplicación, se evita volver a descargar el mismo archivo por error y el instalador se abre automáticamente al finalizar.",
-    "Aviso automático de actualización obligatoria: tanto en Windows como en Android, las actualizaciones críticas se muestran por sí solas aunque la aplicación ya esté abierta o tenga la sesión guardada.",
-    "Estaciones conectadas al instante: la lista de Topología de Red y Terminales actualiza de inmediato las estaciones reales al iniciar sesión y descarta más rápido las sesiones inactivas.",
-    "Lenguaje más claro para el usuario: se retiró el texto técnico del nivel Nube en el Diagrama de Conexión."
+    "Actualizaciones sin interrupciones con sesión abierta: si ya estás trabajando, el sistema solo avisa en la campanita superior con un parpadeo extra y nunca bloquea la pantalla. Si abres el aviso manualmente, siempre podrás cerrarlo con 'Más tarde'. El bloqueo obligatorio aplica únicamente en la pantalla de inicio de sesión.",
+    "Semáforo de señal en Topología de Red: ahora solo se muestra en verde cuando la estación está 'En línea ahora', y cambia a naranja/ámbar cuando la última señal fue hace 1 o 2 minutos, manteniendo la limpieza automática de sesiones inactivas.",
+    "Actualizaciones en Android más confiables: mejor manejo de descargas en pausa, verificación real de existencia del archivo antes de instalar, protección contra toques repetidos, botón de rescate 'Abrir Descargas' y re-evaluación automática del permiso al volver de Ajustes."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.6.9",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.9/Kora-ERP-2.0-v0.1.6.9-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.6.9/Kora-ERP-2.0-v0.1.6.9.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.0",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.0/Kora-ERP-2.0-v0.1.7.0-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.0/Kora-ERP-2.0-v0.1.7.0.apk"
 }
