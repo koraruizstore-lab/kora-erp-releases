@@ -1,16 +1,15 @@
 {
-  "version": "0.1.7.8",
+  "version": "0.1.7.9",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-21T22:00:00Z",
-  "title": "Kora ERP 2.0 v0.1.7.8 — Consolidación de Auditoría Integral, Permisos y Estabilidad Final",
+  "releasedAt": "2026-12-21T22:45:00Z",
+  "title": "Kora ERP 2.0 v0.1.7.9 — Restauración Integral de Vista Previa e Impresión de Documentos",
   "changelog": [
-    "Clientes y CxC: protección con PIN de Supervisor al modificar reglas de Clientes Exclusivos, descuentos en divisas o excepciones de Ventas al Mayor cuando el perfil no tiene permiso de descuentos.",
-    "Consolidación Retail y Restaurante: verificación integral de preórdenes, vendedores, almacén por sucursal, comandas a cocina, recetas y cuadre exacto en Bolívares y divisas.",
-    "Almacén y Kardex: encabezado principal visible, filtrado inteligente de existencias en cero tras traslados entre depósitos y coherencia visual en ventanas y niveles de zoom.",
-    "Estabilidad multiplataforma: verificación consolidada de actualizaciones automáticas seguras en Windows y Android y regresión completa de todos los módulos."
+    "Restauración completa del formato visual de vista previa e impresión en Windows para facturas fiscales, notas, comandas, precuentas, Reporte X, Reporte Z, libros fiscales, recibos de caja, CxC, CxP, nómina y estados de cuenta bancarios.",
+    "Recuperación de tipografía monoespaciada en tickets térmicos (58mm y 80mm), encabezados centrados, negritas, líneas divisoras punteadas y alineación exacta de columnas en Carta Vertical y Carta Horizontal.",
+    "Mejoras de alineación en extractos bancarios y ancho completo de descripciones en tickets térmicos."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.8",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.8/Kora-ERP-2.0-v0.1.7.8-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.8/Kora-ERP-2.0-v0.1.7.8.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.9",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.9/Kora-ERP-2.0-v0.1.7.9-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.9/Kora-ERP-2.0-v0.1.7.9.apk"
 }
