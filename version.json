@@ -1,17 +1,17 @@
 {
-  "version": "0.1.7.5",
+  "version": "0.1.7.6",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-21T20:00:00Z",
-  "title": "Kora ERP 2.0 v0.1.7.5 — Auditoría Retail/Cosméticos, Preórdenes POS y Cuadre de Caja",
+  "releasedAt": "2026-12-21T20:52:00Z",
+  "title": "Kora ERP 2.0 v0.1.7.6 — Flujo Restaurante/KDS, Recetas y Estabilidad Android",
   "changelog": [
-    "Preórdenes en POS: ahora se conserva el nombre rápido en tienda del Consumidor Final en la pantalla de cobro, factura emitida y ticket impreso.",
-    "Atribución de vendedor real: las facturas generadas desde preórdenes acreditan al vendedor que atendió la orden tanto en el comprobante como en Rankings y Vendedores.",
-    "Almacén y Kardex: la sucursal activa selecciona por defecto su propio almacén principal en operaciones de inventario.",
-    "Corte X y Reporte Z: corregido el rango documental de facturas (FAC) excluyendo prefijos PED heredados con orden natural, y unificada la tasa USD del turno en el arqueo para eliminar drifts de redondeo.",
-    "Reportes y Libros: el filtro de vendedores ahora incluye todos los vendedores y operadores reales presentes en las ventas."
+    "Estabilidad en Android 11+: corregido el acceso al puente nativo de actualizaciones para evitar errores de ejecución en dispositivos móviles.",
+    "Pagos mixtos en Bolívares: eliminado el vuelto fantasma por redondeo al dividir una cuenta en partes iguales entre Efectivo Bs. y Pago Móvil, logrando Cierre Z exacto (diferencia Bs. 0,00).",
+    "Mesas y Salón: preservado el nombre rápido del cliente y la atribución real del mesonero en la factura y el ticket impreso, y corregido el almacén principal por sucursal en Mesas y Recetas.",
+    "Modalidad Cuenta Abierta: etiqueta clara de 'Enviar Comanda' y sincronización en tiempo real entre Mesero, Cocina (KDS) y Caja sin reingreso duplicado tras cobrar.",
+    "Semilla demo Restaurante: los depósitos iniciales (Almacén Principal y Cocina) se asignan correctamente a la Sede Principal."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.5",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.5/Kora-ERP-2.0-v0.1.7.5-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.5/Kora-ERP-2.0-v0.1.7.5.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.6",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.6/Kora-ERP-2.0-v0.1.7.6-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.6/Kora-ERP-2.0-v0.1.7.6.apk"
 }
