@@ -1,16 +1,16 @@
 {
-  "version": "0.1.8.2",
+  "version": "0.1.8.3",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-24T17:30:00Z",
-  "title": "Kora ERP 2.0 v0.1.8.2 — Cuarentena de Sistema Completo, Limpieza de Respaldos y Diálogo de Catálogo",
+  "releasedAt": "2026-12-24T18:10:00Z",
+  "title": "Kora ERP 2.0 v0.1.8.3 — Propagación de Sistema Completo a Clientes Secundarios y Expulsión de Sesiones Fantasma",
   "changelog": [
-    "Reinicio de Sistema Completo blindado: cuarentena persistente (system_reset_onboarding_pending), cancelación de sincronizaciones en vuelo por época, desconexión controlada de Firebase hasta acción explícita y tombstone systemResetAt en LAN (Windows y Web) para que la pantalla de Configuración Inicial no vuelva a resucitar datos ni usuarios anteriores.",
-    "Nuevo botón Conectar a empresa existente en Configuración Inicial para volver a vincular explícitamente una empresa previa desde Nube o LAN.",
-    "Eliminada la tarjeta duplicada Reinicio Operativo Controlado en Configuración → Respaldos, dejando únicamente el panel unificado de Reinicio / Borrado Segmentado.",
-    "Reemplazado el cuadro nativo del sistema al eliminar un artículo individual en Catálogo y Precios por un diálogo modal propio de Kora ERP."
+    "Persistencia de _meta.systemResetAt tras reiniciar Windows (lan_server.rs) y exposición explícita de systemResetAt en /api/lan-sync (Windows y Web).",
+    "Propagación automática de Sistema Completo hacia clientes secundarios (Android y otras PC): purga la base local obsoleta antes de fusionar la nueva empresa y bloquea cualquier backfill de datos anteriores.",
+    "Cierre automático de sesiones fantasma en App.tsx: si el usuario o la empresa de una sesión persistida (Android) ya no existen, la sesión se invalida y redirige limpiamente al Login de la nueva empresa.",
+    "Purga de empresa demo heredada cuando la red entrega únicamente empresas reales nuevas, evitando listas mezcladas en el selector de Empresa Activa."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.2",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.2/Kora-ERP-2.0-v0.1.8.2-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.2/Kora-ERP-2.0-v0.1.8.2.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.3",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.3/Kora-ERP-2.0-v0.1.8.3-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.3/Kora-ERP-2.0-v0.1.8.3.apk"
 }
