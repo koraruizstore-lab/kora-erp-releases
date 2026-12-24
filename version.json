@@ -1,15 +1,15 @@
 {
-  "version": "0.1.8.4",
+  "version": "0.1.8.5",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-24T18:35:00Z",
-  "title": "Kora ERP 2.0 v0.1.8.4 — Autocuración de Empresas Mezcladas (Demo vs Real) y Propagación Cloud",
+  "releasedAt": "2026-12-24T19:10:00Z",
+  "title": "Kora ERP 2.0 v0.1.8.5 — Inicio en Resumen Ejecutivo para Administrador",
   "changelog": [
-    "Retiro automático de la empresa demo heredada (Delicias Kora Demo C.A.) y sus usuarios en el servidor LAN (Windows y Web) en cuanto existe una empresa real nueva, impidiendo que equipos antiguos la vuelvan a mezclar.",
-    "Autocuración inmediata en Android y PC al iniciar o sincronizar: aunque ambas empresas lleguen mezcladas desde LAN o Nube sin systemResetAt, se purga la demo obsoleta, se cierra cualquier sesión fantasma y se lleva al usuario limpio al Login de la empresa real.",
-    "Propagación del marcador systemResetAt también por Firebase Cloud (system_meta/reset_state) al ejecutar Sistema Completo."
+    "Al iniciar sesión como Administrador (@admin), la aplicación abre siempre en Resumen Ejecutivo en lugar de quedar retenida en Preórdenes.",
+    "Se corrige la condición de carrera tras cerrar sesión de un usuario operativo (como Vendedora) y volver a entrar como Administrador o cambiar de empresa.",
+    "Se protege el módulo Resumen Ejecutivo en el perfil de sistema del Administrador y se mantiene el acceso directo a Preórdenes para los usuarios Vendedor."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.4",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.4/Kora-ERP-2.0-v0.1.8.4-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.4/Kora-ERP-2.0-v0.1.8.4.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.5",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.5/Kora-ERP-2.0-v0.1.8.5-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.5/Kora-ERP-2.0-v0.1.8.5.apk"
 }
