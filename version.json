@@ -1,15 +1,17 @@
 {
-  "version": "0.1.7.9",
+  "version": "0.1.8.0",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-21T22:45:00Z",
-  "title": "Kora ERP 2.0 v0.1.7.9 — Restauración Integral de Vista Previa e Impresión de Documentos",
+  "releasedAt": "2026-12-24T15:18:00Z",
+  "title": "Kora ERP 2.0 v0.1.8.0 — Producción Limpia, Asistente Inicial y Segmentación de Sucursales",
   "changelog": [
-    "Restauración completa del formato visual de vista previa e impresión en Windows para facturas fiscales, notas, comandas, precuentas, Reporte X, Reporte Z, libros fiscales, recibos de caja, CxC, CxP, nómina y estados de cuenta bancarios.",
-    "Recuperación de tipografía monoespaciada en tickets térmicos (58mm y 80mm), encabezados centrados, negritas, líneas divisoras punteadas y alineación exacta de columnas en Carta Vertical y Carta Horizontal.",
-    "Mejoras de alineación en extractos bancarios y ancho completo de descripciones en tickets térmicos."
+    "Eliminación total de datos de demostración en arranque limpio: nuevo Asistente de Configuración Inicial para crear tu Empresa, Sede Principal, depósito ALM-01 y Administrador real.",
+    "Segmentación estricta de sucursales: permiso granular cambiarSucursal (solo Administrador por defecto), bloqueo explícito en Login para operadores que intenten ingresar a otra sede, y asignación obligatoria de sucursal al crear usuarios.",
+    "Cambio limpio de sucursal para el Administrador desde la barra superior sin cerrar sesión, con reseteo automático de paneles operativos, aislamiento estricto de historial POS/Dashboard/Reportes y registro en auditoría.",
+    "Cada nueva sucursal crea automáticamente su propio depósito principal y las sedes adicionales pueden archivarse si no tienen turnos abiertos.",
+    "Proxy local FIFO para impresora fiscal en el ejecutable de Windows (/api/fiscal-*) y advertencia para logos externos en impresión sin internet."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.7.9",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.9/Kora-ERP-2.0-v0.1.7.9-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.7.9/Kora-ERP-2.0-v0.1.7.9.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.0",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.0/Kora-ERP-2.0-v0.1.8.0-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.0/Kora-ERP-2.0-v0.1.8.0.apk"
 }
