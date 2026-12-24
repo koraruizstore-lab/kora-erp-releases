@@ -1,17 +1,17 @@
 {
-  "version": "0.1.8.0",
+  "version": "0.1.8.1",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-24T15:18:00Z",
-  "title": "Kora ERP 2.0 v0.1.8.0 — Producción Limpia, Asistente Inicial y Segmentación de Sucursales",
+  "releasedAt": "2026-12-24T16:45:00Z",
+  "title": "Kora ERP 2.0 v0.1.8.1 — Memoria de Login, Aislamiento de Topología, Borrado Segmentado y Doble QR",
   "changelog": [
-    "Eliminación total de datos de demostración en arranque limpio: nuevo Asistente de Configuración Inicial para crear tu Empresa, Sede Principal, depósito ALM-01 y Administrador real.",
-    "Segmentación estricta de sucursales: permiso granular cambiarSucursal (solo Administrador por defecto), bloqueo explícito en Login para operadores que intenten ingresar a otra sede, y asignación obligatoria de sucursal al crear usuarios.",
-    "Cambio limpio de sucursal para el Administrador desde la barra superior sin cerrar sesión, con reseteo automático de paneles operativos, aislamiento estricto de historial POS/Dashboard/Reportes y registro en auditoría.",
-    "Cada nueva sucursal crea automáticamente su propio depósito principal y las sedes adicionales pueden archivarse si no tienen turnos abiertos.",
-    "Proxy local FIFO para impresora fiscal en el ejecutable de Windows (/api/fiscal-*) y advertencia para logos externos en impresión sin internet."
+    "Memoria persistente del Login: recuerda siempre la última empresa y sucursal usada en el dispositivo y cae por defecto en Sede Principal (S01).",
+    "Aislamiento total de Topología de Red y periféricos por empresa y sucursal (claves v2 y líder LAN segmentado en Windows/Web).",
+    "Nuevo permiso granular consultarOtrasSucursales (solo Administrador por defecto): permite a supervisores autorizados consultar stock de otras sedes en modo solo lectura sin operar fuera de su sede.",
+    "Reinicio / Borrado Segmentado (Solo Administrador) con tres alcances (Solo Sucursal, Solo Empresa, Sistema Completo), confirmación por nombre exacto, respaldo preventivo SHA-256 opcional, PIN de Admin y auditoría SCOPED_DATA_RESET.",
+    "Licenciamiento comercial real: ancla inmutable de evaluación en 4 capas (incluyendo kora-trial-anchor.json local), contador dinámico de días y horas restantes, soporte cloud_org con aprovisionamiento automático de Firebase, QR de alta capacidad (V1–V25 sin truncamiento), Doble QR exclusivo para Admin y botón Activar / Conectar con QR o Licencia en Onboarding y Login."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.0",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.0/Kora-ERP-2.0-v0.1.8.0-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.0/Kora-ERP-2.0-v0.1.8.0.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.1",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.1/Kora-ERP-2.0-v0.1.8.1-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.1/Kora-ERP-2.0-v0.1.8.1.apk"
 }
