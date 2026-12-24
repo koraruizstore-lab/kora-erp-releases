@@ -1,17 +1,16 @@
 {
-  "version": "0.1.8.1",
+  "version": "0.1.8.2",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-24T16:45:00Z",
-  "title": "Kora ERP 2.0 v0.1.8.1 — Memoria de Login, Aislamiento de Topología, Borrado Segmentado y Doble QR",
+  "releasedAt": "2026-12-24T17:30:00Z",
+  "title": "Kora ERP 2.0 v0.1.8.2 — Cuarentena de Sistema Completo, Limpieza de Respaldos y Diálogo de Catálogo",
   "changelog": [
-    "Memoria persistente del Login: recuerda siempre la última empresa y sucursal usada en el dispositivo y cae por defecto en Sede Principal (S01).",
-    "Aislamiento total de Topología de Red y periféricos por empresa y sucursal (claves v2 y líder LAN segmentado en Windows/Web).",
-    "Nuevo permiso granular consultarOtrasSucursales (solo Administrador por defecto): permite a supervisores autorizados consultar stock de otras sedes en modo solo lectura sin operar fuera de su sede.",
-    "Reinicio / Borrado Segmentado (Solo Administrador) con tres alcances (Solo Sucursal, Solo Empresa, Sistema Completo), confirmación por nombre exacto, respaldo preventivo SHA-256 opcional, PIN de Admin y auditoría SCOPED_DATA_RESET.",
-    "Licenciamiento comercial real: ancla inmutable de evaluación en 4 capas (incluyendo kora-trial-anchor.json local), contador dinámico de días y horas restantes, soporte cloud_org con aprovisionamiento automático de Firebase, QR de alta capacidad (V1–V25 sin truncamiento), Doble QR exclusivo para Admin y botón Activar / Conectar con QR o Licencia en Onboarding y Login."
+    "Reinicio de Sistema Completo blindado: cuarentena persistente (system_reset_onboarding_pending), cancelación de sincronizaciones en vuelo por época, desconexión controlada de Firebase hasta acción explícita y tombstone systemResetAt en LAN (Windows y Web) para que la pantalla de Configuración Inicial no vuelva a resucitar datos ni usuarios anteriores.",
+    "Nuevo botón Conectar a empresa existente en Configuración Inicial para volver a vincular explícitamente una empresa previa desde Nube o LAN.",
+    "Eliminada la tarjeta duplicada Reinicio Operativo Controlado en Configuración → Respaldos, dejando únicamente el panel unificado de Reinicio / Borrado Segmentado.",
+    "Reemplazado el cuadro nativo del sistema al eliminar un artículo individual en Catálogo y Precios por un diálogo modal propio de Kora ERP."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.1",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.1/Kora-ERP-2.0-v0.1.8.1-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.1/Kora-ERP-2.0-v0.1.8.1.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.2",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.2/Kora-ERP-2.0-v0.1.8.2-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.2/Kora-ERP-2.0-v0.1.8.2.apk"
 }
