@@ -1,23 +1,23 @@
 {
-  "version": "0.1.9.1",
+  "version": "0.2.0.0",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-26T22:30:00Z",
-  "title": "Kora ERP 2.0 v0.1.9.1 — Estabilidad en Producción, Protección de Datos y Seguridad",
+  "releasedAt": "2026-12-26T22:50:00Z",
+  "title": "Kora ERP 2.0 v0.2.0.0 — Arranque Ultrarrápido en Android, Menor Peso y Mayor Estabilidad Fiscal",
   "changelog": [
-    "Puente fiscal local corregido: las consultas de estado, puertos, S1 e impresión fiscal desde la versión de Windows ya no devuelven error 404 y el selector de estación líder lee correctamente los parámetros de empresa y sucursal.",
-    "Protección estricta de ruteo de etiquetas ZPL: bloquea el envío accidental de comandos crudos a impresoras térmicas de recibos, fiscales o de oficina, manteniendo intacta la calibración directa de Rongta RP425 (2 columnas 54×20 mm EAN-8 y 1 columna 40×25 mm).",
-    "Protección total de datos locales en actualizaciones de Windows: el instalador y las actualizaciones automáticas ahora conservan intactos tus datos, configuración y licencia local por defecto.",
-    "Sincronización local optimizada: elimina reescrituras repetidas, recálculos innecesarios de auditoría y refrescos completos de pantalla cada 3 segundos cuando no hay novedades, además de corregir el cierre limpio de sesión tras un reinicio remoto.",
-    "Endurecimiento de seguridad en actualizaciones automáticas (dominio oficial HTTPS, ruta segura y validación SHA-256) y en Android (respaldos desactivados, tráfico local privado acotado y menor uso de CPU y del hilo principal)."
+    "Arranque y navegación mucho más rápidos en Android y Windows: los módulos ahora se cargan bajo demanda, las exportaciones a Excel solo se cargan al usarlas y las pantallas se abren con menor consumo de memoria.",
+    "Instalador Android más liviano: las capturas de la Guía de Usuario fueron optimizadas en formato moderno reduciendo significativamente el tamaño total de la aplicación sin perder nitidez.",
+    "Pantalla de inicio más ágil (menos de 1 segundo mínimo) y eliminación de esperas por fuentes externas cuando el equipo opera sin conexión a internet.",
+    "Mayor resiliencia en impresión fiscal para facturas largas: los tiempos de espera del puente fiscal ahora se ajustan automáticamente según la cantidad de líneas del documento.",
+    "Limpieza interna de código obsoleto, dependencias sin uso y unificación de verificaciones de versión para lanzamientos más seguros y mantenibles."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.9.1",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.9.1/Kora-ERP-2.0-v0.1.9.1-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.9.1/Kora-ERP-2.0-v0.1.9.1.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.0",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.0/Kora-ERP-2.0-v0.2.0.0-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.0/Kora-ERP-2.0-v0.2.0.0.apk",
   "sha256": {
-    "windows": "ce5c74e5ecb1c3bf068743e2f48fd2833ca60f39f6b4733de0ed3b8296fceed1",
-    "android": "ab6a6b393c0e58624c5b87bc0aa6d7aead91907b8b02c1fb1affcb5404c9863f"
+    "windows": "887c52e4bdfad16269dade5690e8f7215362c886471102ff65d870fed3ea069c",
+    "android": "be519751263f2b3432bb64ec391f9d573d154e4a66fb5c7dabaab718a5405984"
   },
-  "sha256Windows": "ce5c74e5ecb1c3bf068743e2f48fd2833ca60f39f6b4733de0ed3b8296fceed1",
-  "sha256Android": "ab6a6b393c0e58624c5b87bc0aa6d7aead91907b8b02c1fb1affcb5404c9863f"
+  "sha256Windows": "887c52e4bdfad16269dade5690e8f7215362c886471102ff65d870fed3ea069c",
+  "sha256Android": "be519751263f2b3432bb64ec391f9d573d154e4a66fb5c7dabaab718a5405984"
 }
