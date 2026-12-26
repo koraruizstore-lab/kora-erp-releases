@@ -1,16 +1,16 @@
 {
-  "version": "0.1.8.9",
+  "version": "0.1.9.0",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-26T20:00:00Z",
-  "title": "Kora ERP 2.0 v0.1.8.9 — Calibración 2 Columnas 54×20mm (EAN-8), Cero Filas en Blanco e Instalador Limpio",
+  "releasedAt": "2026-12-26T21:15:00Z",
+  "title": "Kora ERP 2.0 v0.1.9.0 — Impresión Directa ZPL II sin Filas en Blanco (Rongta RP425)",
   "changelog": [
-    "Calibración automática del formato Adhesiva 2 columnas 25×20mm (Rongta / ZPL): separación central predeterminada de 4 mm (rollo total 54×20 mm) y cambio automático de simbología a Forzar EAN-8 al seleccionarlo.",
-    "Al cambiar a otros formatos de etiqueta (como Adhesiva 40×25mm), la simbología regresa automáticamente a Automática para evitar ajustes manuales del personal.",
-    "Eliminación definitiva del salto de 1 fila en blanco (2 etiquetas perdidas) al imprimir en Rongta RP425: alto seguro de 19,4 mm sin padding inferior ni saltos de página extra, integrando el ajuste superior de 3 mm dentro de la etiqueta.",
-    "Instalador de Windows actualizado con la opción de borrar datos locales marcada por defecto, asegurando instalaciones y actualizaciones limpias en equipos con respaldo en la nube."
+    "Nuevo motor de impresión directa ZPL II para etiquetas adhesivas en Windows: elimina de raíz el salto de una fila en blanco entre filas y entre trabajos consecutivos en impresoras Rongta RP425 (203 DPI).",
+    "Detección automática de impresoras de etiquetas ZPL instaladas en el equipo, sin necesidad de tocar Preferencias de impresión ni configurar perfiles en Windows.",
+    "Códigos de barras EAN-8, EAN-13 y Code 128 generados directamente por la impresora con máxima nitidez y agrupación inteligente de filas idénticas (por ejemplo, 8 copias salen corridas en 4 filas continuas).",
+    "Conserva intacta la calibración automática de Adhesiva 2 columnas 25×20mm (separación 4 mm, rollo 54×20 mm y Forzar EAN-8) y el modo de respaldo mediante diálogo o PDF cuando no hay impresora ZPL."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.9",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.9/Kora-ERP-2.0-v0.1.8.9-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.9/Kora-ERP-2.0-v0.1.8.9.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.9.0",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.9.0/Kora-ERP-2.0-v0.1.9.0-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.9.0/Kora-ERP-2.0-v0.1.9.0.apk"
 }
