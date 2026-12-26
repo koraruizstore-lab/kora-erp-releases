@@ -1,15 +1,17 @@
 {
-  "version": "0.1.8.5",
+  "version": "0.1.8.6",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-24T19:10:00Z",
-  "title": "Kora ERP 2.0 v0.1.8.5 — Inicio en Resumen Ejecutivo para Administrador",
+  "releasedAt": "2026-12-26T15:30:00Z",
+  "title": "Kora ERP 2.0 v0.1.8.6 — Exactitud en Pagos Mixtos, Cierre de Caja, Reporte Z e Impresión",
   "changelog": [
-    "Al iniciar sesión como Administrador (@admin), la aplicación abre siempre en Resumen Ejecutivo en lugar de quedar retenida en Preórdenes.",
-    "Se corrige la condición de carrera tras cerrar sesión de un usuario operativo (como Vendedora) y volver a entrar como Administrador o cambiar de empresa.",
-    "Se protege el módulo Resumen Ejecutivo en el perfil de sistema del Administrador y se mantiene el acceso directo a Preórdenes para los usuarios Vendedor."
+    "Se corrige el cálculo de saldo pendiente en pagos mixtos en Bolívares para evitar diferencias de centavos por redondeo intermedio.",
+    "Se corrige el cálculo de IGTF en pagos mixtos con divisas y Pago Móvil para evitar vueltos falsos al completar el cobro exacto.",
+    "El cierre de caja excluye ventas a crédito (CxC) del total cobrado esperado en gaveta, elimina desajustes de centavos en el cuadre y estampa el número de Reporte Z en cada factura del Libro de Ventas.",
+    "Se elimina el aviso falso de clave inicial 1234 para usuarios creados con contraseñas personalizadas.",
+    "Se mejoran la vista previa de impresión térmica 80mm y Reporte Z (mostrando el monto original en divisas y evitando cortes de línea), las alertas globales de stock mínimo y la visibilidad de módulos desactivados."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.5",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.5/Kora-ERP-2.0-v0.1.8.5-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.5/Kora-ERP-2.0-v0.1.8.5.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.6",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.6/Kora-ERP-2.0-v0.1.8.6-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.6/Kora-ERP-2.0-v0.1.8.6.apk"
 }
