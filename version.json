@@ -1,16 +1,16 @@
 {
-  "version": "0.1.8.8",
+  "version": "0.1.8.9",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-26T18:30:00Z",
-  "title": "Kora ERP 2.0 v0.1.8.8 — Etiqueta Adhesiva 2 Columnas 25×20mm y Presets de Un Solo Toque",
+  "releasedAt": "2026-12-26T20:00:00Z",
+  "title": "Kora ERP 2.0 v0.1.8.9 — Calibración 2 Columnas 54×20mm (EAN-8), Cero Filas en Blanco e Instalador Limpio",
   "changelog": [
-    "Nuevo formato nativo Adhesiva 2 columnas 25×20mm (Rongta / ZPL) calibrado para rollos térmicos de 2 columnas (~52mm de ancho con separación central de 2mm), imprimiendo 2 etiquetas reales lado a lado por fila.",
-    "Manejo exacto de cantidades pares e impares en 2 columnas: 2 copias del mismo artículo o 2 artículos distintos salen en una sola fila; si el total es impar, la última fila imprime solo la columna izquierda sin centrarse ni desbordar.",
-    "Restauración automática de un solo toque al cambiar de formato en Imprimir Etiquetas y el modal de Código de Barras: cada formato aplica sus propias medidas (ancho, alto y separación) sin arrastrar valores de otro formato.",
-    "Vista Previa en Vivo fiel al rollo de 2 columnas y compatibilidad total con los interruptores independientes Mostrar precio (Bs.), Mostrar precio referencial (USD/EUR local sin cambiar la moneda global) y Mostrar código interno."
+    "Calibración automática del formato Adhesiva 2 columnas 25×20mm (Rongta / ZPL): separación central predeterminada de 4 mm (rollo total 54×20 mm) y cambio automático de simbología a Forzar EAN-8 al seleccionarlo.",
+    "Al cambiar a otros formatos de etiqueta (como Adhesiva 40×25mm), la simbología regresa automáticamente a Automática para evitar ajustes manuales del personal.",
+    "Eliminación definitiva del salto de 1 fila en blanco (2 etiquetas perdidas) al imprimir en Rongta RP425: alto seguro de 19,4 mm sin padding inferior ni saltos de página extra, integrando el ajuste superior de 3 mm dentro de la etiqueta.",
+    "Instalador de Windows actualizado con la opción de borrar datos locales marcada por defecto, asegurando instalaciones y actualizaciones limpias en equipos con respaldo en la nube."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.8",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.8/Kora-ERP-2.0-v0.1.8.8-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.8/Kora-ERP-2.0-v0.1.8.8.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.9",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.9/Kora-ERP-2.0-v0.1.8.9-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.9/Kora-ERP-2.0-v0.1.8.9.apk"
 }
