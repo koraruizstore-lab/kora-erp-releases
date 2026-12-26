@@ -1,16 +1,23 @@
 {
-  "version": "0.1.9.0",
+  "version": "0.1.9.1",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-26T21:15:00Z",
-  "title": "Kora ERP 2.0 v0.1.9.0 — Impresión Directa ZPL II sin Filas en Blanco (Rongta RP425)",
+  "releasedAt": "2026-12-26T22:30:00Z",
+  "title": "Kora ERP 2.0 v0.1.9.1 — Estabilidad en Producción, Protección de Datos y Seguridad",
   "changelog": [
-    "Nuevo motor de impresión directa ZPL II para etiquetas adhesivas en Windows: elimina de raíz el salto de una fila en blanco entre filas y entre trabajos consecutivos en impresoras Rongta RP425 (203 DPI).",
-    "Detección automática de impresoras de etiquetas ZPL instaladas en el equipo, sin necesidad de tocar Preferencias de impresión ni configurar perfiles en Windows.",
-    "Códigos de barras EAN-8, EAN-13 y Code 128 generados directamente por la impresora con máxima nitidez y agrupación inteligente de filas idénticas (por ejemplo, 8 copias salen corridas en 4 filas continuas).",
-    "Conserva intacta la calibración automática de Adhesiva 2 columnas 25×20mm (separación 4 mm, rollo 54×20 mm y Forzar EAN-8) y el modo de respaldo mediante diálogo o PDF cuando no hay impresora ZPL."
+    "Puente fiscal local corregido: las consultas de estado, puertos, S1 e impresión fiscal desde la versión de Windows ya no devuelven error 404 y el selector de estación líder lee correctamente los parámetros de empresa y sucursal.",
+    "Protección estricta de ruteo de etiquetas ZPL: bloquea el envío accidental de comandos crudos a impresoras térmicas de recibos, fiscales o de oficina, manteniendo intacta la calibración directa de Rongta RP425 (2 columnas 54×20 mm EAN-8 y 1 columna 40×25 mm).",
+    "Protección total de datos locales en actualizaciones de Windows: el instalador y las actualizaciones automáticas ahora conservan intactos tus datos, configuración y licencia local por defecto.",
+    "Sincronización local optimizada: elimina reescrituras repetidas, recálculos innecesarios de auditoría y refrescos completos de pantalla cada 3 segundos cuando no hay novedades, además de corregir el cierre limpio de sesión tras un reinicio remoto.",
+    "Endurecimiento de seguridad en actualizaciones automáticas (dominio oficial HTTPS, ruta segura y validación SHA-256) y en Android (respaldos desactivados, tráfico local privado acotado y menor uso de CPU y del hilo principal)."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.9.0",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.9.0/Kora-ERP-2.0-v0.1.9.0-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.9.0/Kora-ERP-2.0-v0.1.9.0.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.9.1",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.9.1/Kora-ERP-2.0-v0.1.9.1-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.9.1/Kora-ERP-2.0-v0.1.9.1.apk",
+  "sha256": {
+    "windows": "ce5c74e5ecb1c3bf068743e2f48fd2833ca60f39f6b4733de0ed3b8296fceed1",
+    "android": "ab6a6b393c0e58624c5b87bc0aa6d7aead91907b8b02c1fb1affcb5404c9863f"
+  },
+  "sha256Windows": "ce5c74e5ecb1c3bf068743e2f48fd2833ca60f39f6b4733de0ed3b8296fceed1",
+  "sha256Android": "ab6a6b393c0e58624c5b87bc0aa6d7aead91907b8b02c1fb1affcb5404c9863f"
 }
