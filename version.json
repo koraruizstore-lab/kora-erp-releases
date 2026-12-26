@@ -1,17 +1,16 @@
 {
-  "version": "0.1.8.7",
+  "version": "0.1.8.8",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-26T17:15:00Z",
-  "title": "Kora ERP 2.0 v0.1.8.7 — Etiqueta Adhesiva 40×25mm, Precios Independientes y Reserva de Stock en Órdenes",
+  "releasedAt": "2026-12-26T18:30:00Z",
+  "title": "Kora ERP 2.0 v0.1.8.8 — Etiqueta Adhesiva 2 Columnas 25×20mm y Presets de Un Solo Toque",
   "changelog": [
-    "Nuevo formato nativo de etiqueta adhesiva 40×25mm (Rongta RP425 / ZPL 203DPI) con ancho y alto ajustables, sin encabezado ni pie de ticket y con impresión directa desde Código de Barras.",
-    "Configuración independiente de precios en Imprimir Etiquetas: interruptor Mostrar precio (Bs.) y selector local USD ($) / EUR (€) para el precio referencial sin cambiar la moneda global del sistema.",
-    "Se renombra Preórdenes a Órdenes en menús y pantallas manteniendo compatibilidad total con datos y sincronización.",
-    "Reserva de stock en tránsito: al guardar o enviar una orden abierta, las unidades quedan comprometidas para evitar sobreventa entre vendedoras y Caja, mostrándose Disponible vs En tránsito en Órdenes, Catálogo, Almacén y POS.",
-    "Al cancelar una orden abierta se libera el stock reservado de inmediato; al facturarla en Caja se libera la reserva y se ejecuta el descuento definitivo en Kardex/FEFO."
+    "Nuevo formato nativo Adhesiva 2 columnas 25×20mm (Rongta / ZPL) calibrado para rollos térmicos de 2 columnas (~52mm de ancho con separación central de 2mm), imprimiendo 2 etiquetas reales lado a lado por fila.",
+    "Manejo exacto de cantidades pares e impares en 2 columnas: 2 copias del mismo artículo o 2 artículos distintos salen en una sola fila; si el total es impar, la última fila imprime solo la columna izquierda sin centrarse ni desbordar.",
+    "Restauración automática de un solo toque al cambiar de formato en Imprimir Etiquetas y el modal de Código de Barras: cada formato aplica sus propias medidas (ancho, alto y separación) sin arrastrar valores de otro formato.",
+    "Vista Previa en Vivo fiel al rollo de 2 columnas y compatibilidad total con los interruptores independientes Mostrar precio (Bs.), Mostrar precio referencial (USD/EUR local sin cambiar la moneda global) y Mostrar código interno."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.7",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.7/Kora-ERP-2.0-v0.1.8.7-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.7/Kora-ERP-2.0-v0.1.8.7.apk"
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.1.8.8",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.8/Kora-ERP-2.0-v0.1.8.8-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.1.8.8/Kora-ERP-2.0-v0.1.8.8.apk"
 }
