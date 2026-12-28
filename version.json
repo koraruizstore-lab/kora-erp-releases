@@ -1,22 +1,21 @@
 {
-  "version": "0.2.0.3",
+  "version": "0.2.0.4",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-28T18:58:30Z",
-  "title": "Kora ERP 2.0 v0.2.0.3 — Aislamiento Total por Sucursal, Recetas Blindadas y Cierre Limpio",
+  "releasedAt": "2026-12-28T19:20:00Z",
+  "title": "Kora ERP 2.0 v0.2.0.4 — Comanda Térmica Simultánea en Cocina y Badge en Sidebar",
   "changelog": [
-    "Aislamiento visual total por sucursal: los operadores sin permiso multi-sucursal solo ven y operan datos, KPIs, reportes, auditoría, usuarios, sesiones, mensajería, notificaciones operativas, nómina y contabilidad de su propia sede.",
-    "Catálogo maestro y directorio comercial compartidos: los productos, precios y fichas de clientes/proveedores se comparten a nivel de empresa, pero cada sucursal muestra únicamente sus propios saldos, facturas y movimientos.",
-    "Precios de recetas blindados: al guardar una receta o actualizar costos de ingredientes, el sistema actualiza únicamente el costo teórico y el margen informativo sin modificar los precios de venta manuales.",
-    "Cierre limpio de sesión en escritorio: al cerrar la ventana principal o salir para actualizar, la sesión activa se libera limpiamente antes de cerrar el programa, eliminando falsos avisos de sesión previa al volver a entrar."
+    "Impresión simultánea en cocina: al facturar un pedido de restaurante desde Caja/POS con copia de cocina activa e impresora configurada, la comanda térmica ESC/POS se envía silenciosamente a cocina sin abrir diálogos adicionales al cajero.",
+    "Aviso visual de comandas listas en mostrador: el badge numérico parpadeante ahora se muestra en Mesas y Salón y en Cocina (KDS), en el tooltip del menú colapsado y también en la navegación móvil/tablet.",
+    "Protección de enrutamiento ESC/POS en escritorio: el nuevo comando nativo RAW bloquea impresoras virtuales (PDF/XPS/Fax) y de etiquetas ZPL para evitar trabajos corruptos."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.3",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.3/Kora-ERP-2.0-v0.2.0.3-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.3/Kora-ERP-2.0-v0.2.0.3.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.4",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.4/Kora-ERP-2.0-v0.2.0.4-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.4/Kora-ERP-2.0-v0.2.0.4.apk",
   "sha256": {
-    "windows": "b38863d32188a949b2eb492bb9f92f2c1e8502be6a99fa7a7ed5e3d9002c0a31",
-    "android": "7b473413c30371f7cef4f138ee1ed8938967a71225e2af751d00cc5ef85889f8"
+    "windows": "f9463099e6a1388be12a7e950e8d903ae4b6886d1c0e8458f35f46afe36dabb6",
+    "android": "9edab46be77c0362fa7c6a0950c63dd3166010e4f7583a0a0f0208b57a49b54d"
   },
-  "sha256Windows": "b38863d32188a949b2eb492bb9f92f2c1e8502be6a99fa7a7ed5e3d9002c0a31",
-  "sha256Android": "7b473413c30371f7cef4f138ee1ed8938967a71225e2af751d00cc5ef85889f8"
+  "sha256Windows": "f9463099e6a1388be12a7e950e8d903ae4b6886d1c0e8458f35f46afe36dabb6",
+  "sha256Android": "9edab46be77c0362fa7c6a0950c63dd3166010e4f7583a0a0f0208b57a49b54d"
 }
