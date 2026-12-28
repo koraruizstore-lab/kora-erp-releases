@@ -1,23 +1,23 @@
 {
-  "version": "0.2.0.1",
+  "version": "0.2.0.2",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-28T17:24:00Z",
-  "title": "Kora ERP 2.0 v0.2.0.1 — Estabilidad en CxC/CxP, Arqueo de Caja, Recetas y Restaurante",
+  "releasedAt": "2026-12-28T18:18:30Z",
+  "title": "Kora ERP 2.0 v0.2.0.2 — Blindaje Multi-Sucursal (Correlativos, Red Local y Seguridad)",
   "changelog": [
-    "Estabilidad en transacciones de Clientes (CxC) y Proveedores (CxP): el registro en auditoría ahora se ejecuta de forma segura fuera de la transacción principal.",
-    "Arqueo de caja y cortes X/Z más precisos: los gastos pagados desde la caja del turno se separan por moneda y se reflejan sin doble conteo ni doble resta en la Ganancia Operativa Neta.",
-    "Arranque inicial más fluido: al crear la empresa por primera vez se ingresa directamente al panel principal sin pasar de forma momentánea por la pantalla de inicio de sesión.",
-    "Producción y venta de platos/productos compuestos mejoradas: al facturar se descuenta primero el stock de producto terminado fabricado en el almacén de despacho antes de recurrir a la receta de insumos.",
-    "Restaurante y Mesas: el módulo ahora respeta el almacén de despacho configurado en la sucursal (por ejemplo, Cocina) y las nuevas recetas priorizan unidades de conteo o porción (Und) por defecto."
+    "Numeración independiente por sucursal: las ventas, compras, comprobantes de retención y documentos digitales ahora mantienen correlativos separados y sin duplicados cuando dos o más sedes operan en paralelo.",
+    "Dirección de red local aislada por sede: cada estación principal publica su dirección de conexión en un espacio propio de su sucursal para evitar que una sede interfiera con otra.",
+    "Elección de estación líder independiente por sucursal: cada local gestiona su propia coordinación de red sin competir con otras sedes de la misma empresa.",
+    "Control estricto de sucursal en la sesión: los usuarios sin permiso para cambiar de sede siempre ingresan y permanecen en su sucursal asignada, incluso si el estado local queda alterado.",
+    "Autorizaciones de supervisor limitadas a su sucursal: un supervisor asignado a una sede no puede aprobar operaciones en otra sucursal si no cuenta con permiso multi-sucursal."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.1",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.1/Kora-ERP-2.0-v0.2.0.1-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.1/Kora-ERP-2.0-v0.2.0.1.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.2",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.2/Kora-ERP-2.0-v0.2.0.2-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.2/Kora-ERP-2.0-v0.2.0.2.apk",
   "sha256": {
-    "windows": "a5b956f6f75a45a490c7a203d7ceb696bf6c44bb86e9cf9497704d022f4ecd98",
-    "android": "5bc35216adbfd67653166f4aad11c5fc35ac74da83789ca83e3be27cb5796adc"
+    "windows": "64b12e4f034dd5e3330c5680b3445d071868ec9b7153e78b372cfe6a1fa6fa97",
+    "android": "24ca01f6c79dd891ca6db335de9967f2e82ef18a199052863aa37eb49ff0bb2a"
   },
-  "sha256Windows": "a5b956f6f75a45a490c7a203d7ceb696bf6c44bb86e9cf9497704d022f4ecd98",
-  "sha256Android": "5bc35216adbfd67653166f4aad11c5fc35ac74da83789ca83e3be27cb5796adc"
+  "sha256Windows": "64b12e4f034dd5e3330c5680b3445d071868ec9b7153e78b372cfe6a1fa6fa97",
+  "sha256Android": "24ca01f6c79dd891ca6db335de9967f2e82ef18a199052863aa37eb49ff0bb2a"
 }
