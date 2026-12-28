@@ -1,23 +1,22 @@
 {
-  "version": "0.2.0.2",
+  "version": "0.2.0.3",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-28T18:18:30Z",
-  "title": "Kora ERP 2.0 v0.2.0.2 — Blindaje Multi-Sucursal (Correlativos, Red Local y Seguridad)",
+  "releasedAt": "2026-12-28T18:58:30Z",
+  "title": "Kora ERP 2.0 v0.2.0.3 — Aislamiento Total por Sucursal, Recetas Blindadas y Cierre Limpio",
   "changelog": [
-    "Numeración independiente por sucursal: las ventas, compras, comprobantes de retención y documentos digitales ahora mantienen correlativos separados y sin duplicados cuando dos o más sedes operan en paralelo.",
-    "Dirección de red local aislada por sede: cada estación principal publica su dirección de conexión en un espacio propio de su sucursal para evitar que una sede interfiera con otra.",
-    "Elección de estación líder independiente por sucursal: cada local gestiona su propia coordinación de red sin competir con otras sedes de la misma empresa.",
-    "Control estricto de sucursal en la sesión: los usuarios sin permiso para cambiar de sede siempre ingresan y permanecen en su sucursal asignada, incluso si el estado local queda alterado.",
-    "Autorizaciones de supervisor limitadas a su sucursal: un supervisor asignado a una sede no puede aprobar operaciones en otra sucursal si no cuenta con permiso multi-sucursal."
+    "Aislamiento visual total por sucursal: los operadores sin permiso multi-sucursal solo ven y operan datos, KPIs, reportes, auditoría, usuarios, sesiones, mensajería, notificaciones operativas, nómina y contabilidad de su propia sede.",
+    "Catálogo maestro y directorio comercial compartidos: los productos, precios y fichas de clientes/proveedores se comparten a nivel de empresa, pero cada sucursal muestra únicamente sus propios saldos, facturas y movimientos.",
+    "Precios de recetas blindados: al guardar una receta o actualizar costos de ingredientes, el sistema actualiza únicamente el costo teórico y el margen informativo sin modificar los precios de venta manuales.",
+    "Cierre limpio de sesión en escritorio: al cerrar la ventana principal o salir para actualizar, la sesión activa se libera limpiamente antes de cerrar el programa, eliminando falsos avisos de sesión previa al volver a entrar."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.2",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.2/Kora-ERP-2.0-v0.2.0.2-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.2/Kora-ERP-2.0-v0.2.0.2.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.3",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.3/Kora-ERP-2.0-v0.2.0.3-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.3/Kora-ERP-2.0-v0.2.0.3.apk",
   "sha256": {
-    "windows": "64b12e4f034dd5e3330c5680b3445d071868ec9b7153e78b372cfe6a1fa6fa97",
-    "android": "24ca01f6c79dd891ca6db335de9967f2e82ef18a199052863aa37eb49ff0bb2a"
+    "windows": "b38863d32188a949b2eb492bb9f92f2c1e8502be6a99fa7a7ed5e3d9002c0a31",
+    "android": "7b473413c30371f7cef4f138ee1ed8938967a71225e2af751d00cc5ef85889f8"
   },
-  "sha256Windows": "64b12e4f034dd5e3330c5680b3445d071868ec9b7153e78b372cfe6a1fa6fa97",
-  "sha256Android": "24ca01f6c79dd891ca6db335de9967f2e82ef18a199052863aa37eb49ff0bb2a"
+  "sha256Windows": "b38863d32188a949b2eb492bb9f92f2c1e8502be6a99fa7a7ed5e3d9002c0a31",
+  "sha256Android": "7b473413c30371f7cef4f138ee1ed8938967a71225e2af751d00cc5ef85889f8"
 }
