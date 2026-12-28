@@ -1,21 +1,22 @@
 {
-  "version": "0.2.0.5",
+  "version": "0.2.0.6",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-28T20:12:18Z",
-  "title": "Kora ERP 2.0 v0.2.0.5 — Arquitectura Modular por Feature Folders",
+  "releasedAt": "2026-12-28T21:00:12Z",
+  "title": "Kora ERP 2.0 v0.2.0.6 — Corrección de Sesión, Login Rápido Android y Salida Confirmada",
   "changelog": [
-    "Nueva arquitectura modular por Feature Folders: los módulos operativos, comerciales, financieros y administrativos quedaron organizados en carpetas autónomas bajo src/features/ con fronteras de arquitectura verificadas automáticamente.",
-    "Capa central y componentes compartidos: los tipos de dominio, la persistencia comercial partida por dominio y las primitivas de interfaz se consolidaron en src/core/ y src/shared/.",
-    "Cierre de migración estructural: se eliminaron los 61 archivos puente (shims) obsoletos y se actualizaron las importaciones en la aplicación sin alterar la lógica de negocio ni las operaciones existentes."
+    "Sesión única sin falsos positivos: registerActiveSession ahora valida la ventana de vida real (2.5 min con heartbeat) mediante isPreviousSessionTrulyLive para no mostrar 'Sesión previa cerrada automáticamente' ante registros fantasma antiguos.",
+    "Login Android ultrarrápido con PC apagada: timeout corto (1s) para sonda LAN y sin escaneo bloqueante de subred (254-2032 IPs) durante el inicio de sesión; hidratación Cloud inmediata cuando la base local está vacía.",
+    "Botón atrás en Android con confirmación compartida: MainActivity intercepta el botón/gesto atrás vía OnBackPressedCallback y despacha el mismo evento kora-close-requested de PC (reutilizando exactamente el mismo diálogo ¿Desea salir de Kora ERP 2.0?), liberando la sesión activa antes de cerrar vía KoraNetPlugin.exitApp().",
+    "Verificación de NSIS y datos persistidos: las actualizaciones (/UPDATE) preservan datos y licencia por defecto, mientras la desinstalación manual muestra la casilla para conservar o eliminar %APPDATA%\\com.koraerp.app y %LOCALAPPDATA%\\com.koraerp.app."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.5",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.5/Kora-ERP-2.0-v0.2.0.5-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.5/Kora-ERP-2.0-v0.2.0.5.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.6",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.6/Kora-ERP-2.0-v0.2.0.6-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.6/Kora-ERP-2.0-v0.2.0.6.apk",
   "sha256": {
-    "windows": "df28779712c044655f59d565fc8b44fb1a178c89db3785d57cce231e0ea74a71",
-    "android": "02b57228b58fe6dbf0ccbbad3e8039d07ccdf6272e9f84169815d695a60990a3"
+    "windows": "7fabbe6590e9641f35a5c8bea09d8250ac581f01ab5b49aa12ec347d4fe452b2",
+    "android": "a96018fca5f166467e72f02eb4c3d558d7d43263be06350734bb52013770068b"
   },
-  "sha256Windows": "df28779712c044655f59d565fc8b44fb1a178c89db3785d57cce231e0ea74a71",
-  "sha256Android": "02b57228b58fe6dbf0ccbbad3e8039d07ccdf6272e9f84169815d695a60990a3"
+  "sha256Windows": "7fabbe6590e9641f35a5c8bea09d8250ac581f01ab5b49aa12ec347d4fe452b2",
+  "sha256Android": "a96018fca5f166467e72f02eb4c3d558d7d43263be06350734bb52013770068b"
 }
