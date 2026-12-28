@@ -1,23 +1,23 @@
 {
-  "version": "0.2.0.0",
+  "version": "0.2.0.1",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-26T22:50:00Z",
-  "title": "Kora ERP 2.0 v0.2.0.0 — Arranque Ultrarrápido en Android, Menor Peso y Mayor Estabilidad Fiscal",
+  "releasedAt": "2026-12-28T17:24:00Z",
+  "title": "Kora ERP 2.0 v0.2.0.1 — Estabilidad en CxC/CxP, Arqueo de Caja, Recetas y Restaurante",
   "changelog": [
-    "Arranque y navegación mucho más rápidos en Android y Windows: los módulos ahora se cargan bajo demanda, las exportaciones a Excel solo se cargan al usarlas y las pantallas se abren con menor consumo de memoria.",
-    "Instalador Android más liviano: las capturas de la Guía de Usuario fueron optimizadas en formato moderno reduciendo significativamente el tamaño total de la aplicación sin perder nitidez.",
-    "Pantalla de inicio más ágil (menos de 1 segundo mínimo) y eliminación de esperas por fuentes externas cuando el equipo opera sin conexión a internet.",
-    "Mayor resiliencia en impresión fiscal para facturas largas: los tiempos de espera del puente fiscal ahora se ajustan automáticamente según la cantidad de líneas del documento.",
-    "Limpieza interna de código obsoleto, dependencias sin uso y unificación de verificaciones de versión para lanzamientos más seguros y mantenibles."
+    "Estabilidad en transacciones de Clientes (CxC) y Proveedores (CxP): el registro en auditoría ahora se ejecuta de forma segura fuera de la transacción principal.",
+    "Arqueo de caja y cortes X/Z más precisos: los gastos pagados desde la caja del turno se separan por moneda y se reflejan sin doble conteo ni doble resta en la Ganancia Operativa Neta.",
+    "Arranque inicial más fluido: al crear la empresa por primera vez se ingresa directamente al panel principal sin pasar de forma momentánea por la pantalla de inicio de sesión.",
+    "Producción y venta de platos/productos compuestos mejoradas: al facturar se descuenta primero el stock de producto terminado fabricado en el almacén de despacho antes de recurrir a la receta de insumos.",
+    "Restaurante y Mesas: el módulo ahora respeta el almacén de despacho configurado en la sucursal (por ejemplo, Cocina) y las nuevas recetas priorizan unidades de conteo o porción (Und) por defecto."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.0",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.0/Kora-ERP-2.0-v0.2.0.0-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.0/Kora-ERP-2.0-v0.2.0.0.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.1",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.1/Kora-ERP-2.0-v0.2.0.1-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.1/Kora-ERP-2.0-v0.2.0.1.apk",
   "sha256": {
-    "windows": "887c52e4bdfad16269dade5690e8f7215362c886471102ff65d870fed3ea069c",
-    "android": "be519751263f2b3432bb64ec391f9d573d154e4a66fb5c7dabaab718a5405984"
+    "windows": "a5b956f6f75a45a490c7a203d7ceb696bf6c44bb86e9cf9497704d022f4ecd98",
+    "android": "5bc35216adbfd67653166f4aad11c5fc35ac74da83789ca83e3be27cb5796adc"
   },
-  "sha256Windows": "887c52e4bdfad16269dade5690e8f7215362c886471102ff65d870fed3ea069c",
-  "sha256Android": "be519751263f2b3432bb64ec391f9d573d154e4a66fb5c7dabaab718a5405984"
+  "sha256Windows": "a5b956f6f75a45a490c7a203d7ceb696bf6c44bb86e9cf9497704d022f4ecd98",
+  "sha256Android": "5bc35216adbfd67653166f4aad11c5fc35ac74da83789ca83e3be27cb5796adc"
 }
