@@ -1,21 +1,21 @@
 {
-  "version": "0.2.0.4",
+  "version": "0.2.0.5",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-28T19:20:00Z",
-  "title": "Kora ERP 2.0 v0.2.0.4 — Comanda Térmica Simultánea en Cocina y Badge en Sidebar",
+  "releasedAt": "2026-12-28T20:12:18Z",
+  "title": "Kora ERP 2.0 v0.2.0.5 — Arquitectura Modular por Feature Folders",
   "changelog": [
-    "Impresión simultánea en cocina: al facturar un pedido de restaurante desde Caja/POS con copia de cocina activa e impresora configurada, la comanda térmica ESC/POS se envía silenciosamente a cocina sin abrir diálogos adicionales al cajero.",
-    "Aviso visual de comandas listas en mostrador: el badge numérico parpadeante ahora se muestra en Mesas y Salón y en Cocina (KDS), en el tooltip del menú colapsado y también en la navegación móvil/tablet.",
-    "Protección de enrutamiento ESC/POS en escritorio: el nuevo comando nativo RAW bloquea impresoras virtuales (PDF/XPS/Fax) y de etiquetas ZPL para evitar trabajos corruptos."
+    "Nueva arquitectura modular por Feature Folders: los módulos operativos, comerciales, financieros y administrativos quedaron organizados en carpetas autónomas bajo src/features/ con fronteras de arquitectura verificadas automáticamente.",
+    "Capa central y componentes compartidos: los tipos de dominio, la persistencia comercial partida por dominio y las primitivas de interfaz se consolidaron en src/core/ y src/shared/.",
+    "Cierre de migración estructural: se eliminaron los 61 archivos puente (shims) obsoletos y se actualizaron las importaciones en la aplicación sin alterar la lógica de negocio ni las operaciones existentes."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.4",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.4/Kora-ERP-2.0-v0.2.0.4-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.4/Kora-ERP-2.0-v0.2.0.4.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.5",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.5/Kora-ERP-2.0-v0.2.0.5-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.5/Kora-ERP-2.0-v0.2.0.5.apk",
   "sha256": {
-    "windows": "f9463099e6a1388be12a7e950e8d903ae4b6886d1c0e8458f35f46afe36dabb6",
-    "android": "9edab46be77c0362fa7c6a0950c63dd3166010e4f7583a0a0f0208b57a49b54d"
+    "windows": "df28779712c044655f59d565fc8b44fb1a178c89db3785d57cce231e0ea74a71",
+    "android": "02b57228b58fe6dbf0ccbbad3e8039d07ccdf6272e9f84169815d695a60990a3"
   },
-  "sha256Windows": "f9463099e6a1388be12a7e950e8d903ae4b6886d1c0e8458f35f46afe36dabb6",
-  "sha256Android": "9edab46be77c0362fa7c6a0950c63dd3166010e4f7583a0a0f0208b57a49b54d"
+  "sha256Windows": "df28779712c044655f59d565fc8b44fb1a178c89db3785d57cce231e0ea74a71",
+  "sha256Android": "02b57228b58fe6dbf0ccbbad3e8039d07ccdf6272e9f84169815d695a60990a3"
 }
