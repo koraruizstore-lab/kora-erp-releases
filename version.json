@@ -1,19 +1,19 @@
 {
-  "version": "0.2.0.8",
+  "version": "0.2.0.9",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-29T16:43:00Z",
-  "title": "Kora ERP 2.0 v0.2.0.8 — Ajuste de Posición de Notificaciones",
+  "releasedAt": "2026-12-29T16:58:15Z",
+  "title": "Kora ERP 2.0 v0.2.0.9 — Opción de Conservar o Borrar Datos en el Instalador Windows",
   "changelog": [
-    "Notificaciones en su posición original: los avisos flotantes vuelven a mostrarse en la esquina superior derecha para mantener la experiencia habitual de uso."
+    "Instalador Windows con elección explícita de datos: al actualizar o reinstalar sobre una versión existente ahora aparece una pantalla en español para elegir entre conservar los datos actuales (actualización normal, seleccionada por defecto) o borrar los datos y caché anteriores (instalación limpia completa)."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.8",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.8/Kora-ERP-2.0-v0.2.0.8-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.8/Kora-ERP-2.0-v0.2.0.8.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.9",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.9/Kora-ERP-2.0-v0.2.0.9-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.9/Kora-ERP-2.0-v0.2.0.9.apk",
   "sha256": {
-    "windows": "10bf3702b820606d8b093508c0ffbeb37f4ab71555f8ce08e4ee26e935e2a124",
-    "android": "7751ace61c535fc252d3281ab5725386bbc93be08671e88fb0d6ee3f02c7acbb"
+    "windows": "17de690368eeae04863037712d75eab6d5e5f229932bc9b6149dcec6181e7101",
+    "android": "9db87b2969a0d3e12fe11ab9b88940ebc19aa7e2bb54e4bf54f23fc618be263d"
   },
-  "sha256Windows": "10bf3702b820606d8b093508c0ffbeb37f4ab71555f8ce08e4ee26e935e2a124",
-  "sha256Android": "7751ace61c535fc252d3281ab5725386bbc93be08671e88fb0d6ee3f02c7acbb"
+  "sha256Windows": "17de690368eeae04863037712d75eab6d5e5f229932bc9b6149dcec6181e7101",
+  "sha256Android": "9db87b2969a0d3e12fe11ab9b88940ebc19aa7e2bb54e4bf54f23fc618be263d"
 }
