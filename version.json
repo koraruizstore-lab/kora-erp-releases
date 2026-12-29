@@ -1,22 +1,22 @@
 {
-  "version": "0.2.0.6",
+  "version": "0.2.0.7",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-28T21:00:12Z",
-  "title": "Kora ERP 2.0 v0.2.0.6 — Corrección de Sesión, Login Rápido Android y Salida Confirmada",
+  "releasedAt": "2026-12-29T16:03:45Z",
+  "title": "Kora ERP 2.0 v0.2.0.7 — Mejoras Multi-Sucursal, Reporte Z por Sede y Estabilidad QA",
   "changelog": [
-    "Sesión única sin falsos positivos: registerActiveSession ahora valida la ventana de vida real (2.5 min con heartbeat) mediante isPreviousSessionTrulyLive para no mostrar 'Sesión previa cerrada automáticamente' ante registros fantasma antiguos.",
-    "Login Android ultrarrápido con PC apagada: timeout corto (1s) para sonda LAN y sin escaneo bloqueante de subred (254-2032 IPs) durante el inicio de sesión; hidratación Cloud inmediata cuando la base local está vacía.",
-    "Botón atrás en Android con confirmación compartida: MainActivity intercepta el botón/gesto atrás vía OnBackPressedCallback y despacha el mismo evento kora-close-requested de PC (reutilizando exactamente el mismo diálogo ¿Desea salir de Kora ERP 2.0?), liberando la sesión activa antes de cerrar vía KoraNetPlugin.exitApp().",
-    "Verificación de NSIS y datos persistidos: las actualizaciones (/UPDATE) preservan datos y licencia por defecto, mientras la desinstalación manual muestra la casilla para conservar o eliminar %APPDATA%\\com.koraerp.app y %LOCALAPPDATA%\\com.koraerp.app."
+    "Autorización de supervisor multi-sucursal: ahora los administradores y supervisores con permiso global pueden autorizar aperturas, cierres de caja y operaciones protegidas desde cualquier sucursal secundaria sin cerrar sesión.",
+    "Reporte Z independiente por sede y gestión de sucursales: el correlativo de cierre Z se lleva separado por sucursal (igual que facturas y pedidos) y ya puedes renombrar sucursales existentes desde Configuración.",
+    "Nuevas empresas, reinicio de sistema y PIN alineados: las empresas nuevas crean automáticamente el cliente Consumidor Final, el reinicio completo de sistema limpia contadores previos sin cerrar la sesión tras la configuración inicial, y el PIN de supervisor admite de 4 a 8 dígitos.",
+    "Mejoras visuales y de Almacén: los avisos flotantes se muestran en la esquina inferior derecha sin tapar botones ni controles de cierre, y Almacén y Kardex sincroniza automáticamente su depósito al cambiar de sucursal en el encabezado."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.6",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.6/Kora-ERP-2.0-v0.2.0.6-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.6/Kora-ERP-2.0-v0.2.0.6.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.7",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.7/Kora-ERP-2.0-v0.2.0.7-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.7/Kora-ERP-2.0-v0.2.0.7.apk",
   "sha256": {
-    "windows": "7fabbe6590e9641f35a5c8bea09d8250ac581f01ab5b49aa12ec347d4fe452b2",
-    "android": "a96018fca5f166467e72f02eb4c3d558d7d43263be06350734bb52013770068b"
+    "windows": "133c1d1c7046acab6277a36f98c842fa5fdedfb6f452f7d065e42506612720d0",
+    "android": "71c7bff8b39f310b521f7741ea377760807f4b5504a19bfa5dcbc1ba545ea5c0"
   },
-  "sha256Windows": "7fabbe6590e9641f35a5c8bea09d8250ac581f01ab5b49aa12ec347d4fe452b2",
-  "sha256Android": "a96018fca5f166467e72f02eb4c3d558d7d43263be06350734bb52013770068b"
+  "sha256Windows": "133c1d1c7046acab6277a36f98c842fa5fdedfb6f452f7d065e42506612720d0",
+  "sha256Android": "71c7bff8b39f310b521f7741ea377760807f4b5504a19bfa5dcbc1ba545ea5c0"
 }
