@@ -1,22 +1,19 @@
 {
-  "version": "0.2.0.7",
+  "version": "0.2.0.8",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-29T16:03:45Z",
-  "title": "Kora ERP 2.0 v0.2.0.7 — Mejoras Multi-Sucursal, Reporte Z por Sede y Estabilidad QA",
+  "releasedAt": "2026-12-29T16:43:00Z",
+  "title": "Kora ERP 2.0 v0.2.0.8 — Ajuste de Posición de Notificaciones",
   "changelog": [
-    "Autorización de supervisor multi-sucursal: ahora los administradores y supervisores con permiso global pueden autorizar aperturas, cierres de caja y operaciones protegidas desde cualquier sucursal secundaria sin cerrar sesión.",
-    "Reporte Z independiente por sede y gestión de sucursales: el correlativo de cierre Z se lleva separado por sucursal (igual que facturas y pedidos) y ya puedes renombrar sucursales existentes desde Configuración.",
-    "Nuevas empresas, reinicio de sistema y PIN alineados: las empresas nuevas crean automáticamente el cliente Consumidor Final, el reinicio completo de sistema limpia contadores previos sin cerrar la sesión tras la configuración inicial, y el PIN de supervisor admite de 4 a 8 dígitos.",
-    "Mejoras visuales y de Almacén: los avisos flotantes se muestran en la esquina inferior derecha sin tapar botones ni controles de cierre, y Almacén y Kardex sincroniza automáticamente su depósito al cambiar de sucursal en el encabezado."
+    "Notificaciones en su posición original: los avisos flotantes vuelven a mostrarse en la esquina superior derecha para mantener la experiencia habitual de uso."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.7",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.7/Kora-ERP-2.0-v0.2.0.7-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.7/Kora-ERP-2.0-v0.2.0.7.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.0.8",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.8/Kora-ERP-2.0-v0.2.0.8-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.0.8/Kora-ERP-2.0-v0.2.0.8.apk",
   "sha256": {
-    "windows": "133c1d1c7046acab6277a36f98c842fa5fdedfb6f452f7d065e42506612720d0",
-    "android": "71c7bff8b39f310b521f7741ea377760807f4b5504a19bfa5dcbc1ba545ea5c0"
+    "windows": "10bf3702b820606d8b093508c0ffbeb37f4ab71555f8ce08e4ee26e935e2a124",
+    "android": "7751ace61c535fc252d3281ab5725386bbc93be08671e88fb0d6ee3f02c7acbb"
   },
-  "sha256Windows": "133c1d1c7046acab6277a36f98c842fa5fdedfb6f452f7d065e42506612720d0",
-  "sha256Android": "71c7bff8b39f310b521f7741ea377760807f4b5504a19bfa5dcbc1ba545ea5c0"
+  "sha256Windows": "10bf3702b820606d8b093508c0ffbeb37f4ab71555f8ce08e4ee26e935e2a124",
+  "sha256Android": "7751ace61c535fc252d3281ab5725386bbc93be08671e88fb0d6ee3f02c7acbb"
 }
