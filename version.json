@@ -1,25 +1,21 @@
 {
-  "version": "0.2.1.0",
+  "version": "0.2.1.1",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-30T21:41:30Z",
-  "title": "Kora ERP 2.0 v0.2.1.0 — Correcciones Pre-Producción (Licencias, Reinicio Multi-PC, Catálogo y Conversión Real)",
+  "releasedAt": "2026-12-30T22:32:45Z",
+  "title": "Kora ERP 2.0 v0.2.1.1 — Detección Automática Multi-PC, Escaneo LAN y Cierre Seguro",
   "changelog": [
-    "Licenciamiento: desbloqueo inmediato al activar licencias firmadas vigentes (incluyendo perpetuas) y mayor tolerancia ante ajustes automáticos de reloj o zona horaria del equipo.",
-    "Reinicio de Sistema Completo multi-PC: purga completa en la nube y red local tras Borrado Total, con transición automática de Configuración Inicial a Inicio de Sesión en equipos secundarios cuando la primera PC configura la nueva empresa.",
-    "Eliminación del aviso falso de sesión cerrada por reinicio de sistema en equipos recién instalados sin sesión previa.",
-    "Catálogo y Precios: bloqueo de la tecla Enter de pistola de código de barras exclusivamente dentro del modal Crear/Editar Artículo sin afectar POS, Órdenes, Compras ni Inventario.",
-    "Listas de precios y descuentos: etiquetas claras de Margen % sobre costo (estilo Valery) y todos los porcentajes/reglas de descuentos por defecto iniciando en 0 (Ventas al Mayor apagado inicialmente).",
-    "Fotos en Catálogo (vista Tabla): indicador discreto de miniatura o etiqueta Sin foto sin aumentar altura de fila ni agregar columnas, junto con filtro rápido (Todas / Con foto / Sin foto).",
-    "Conversión real de moneda: alternancia entre EUR, USD y Bolívares calculada con la relación real de tasas manteniendo consistente el equivalente en Bs."
+    "Sincronización inicial multi-PC garantizada: la primera estación confirma la carga de la nueva empresa en la nube y red local antes de anunciarla a los demás equipos.",
+    "Detección automática y botón Conectar a empresa existente mejorados: escaneo real de la red local excluyendo el propio equipo, reintento automático de escucha en la nube y mensajes claros si ocurre un error de conexión.",
+    "Cierre seguro de ventana corregido: el botón cerrar (X) ahora muestra siempre la confirmación de salida y responde correctamente desde Configuración Inicial, Inicio de Sesión y la pantalla de carga."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.0",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.0/Kora-ERP-2.0-v0.2.1.0-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.0/Kora-ERP-2.0-v0.2.1.0.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.1",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.1/Kora-ERP-2.0-v0.2.1.1-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.1/Kora-ERP-2.0-v0.2.1.1.apk",
   "sha256": {
-    "windows": "8c4a90e4e881a9e00c55b9199677a0c50abc99caf0dbe4e1d078bd4e28301cc3",
-    "android": "b32d61b08406fcbfc6cfd38053a94e222508153fc1fd230e3d54975deb02aa1d"
+    "windows": "d835975b358025e6a2a72c602a2ff6c8a69d6b3b957b3dc9e4c383a5ffdd6d3a",
+    "android": "75be7f71f9642fada11cd1e2866649efc0c98b52e3a453277e62eea874c2a367"
   },
-  "sha256Windows": "8c4a90e4e881a9e00c55b9199677a0c50abc99caf0dbe4e1d078bd4e28301cc3",
-  "sha256Android": "b32d61b08406fcbfc6cfd38053a94e222508153fc1fd230e3d54975deb02aa1d"
+  "sha256Windows": "d835975b358025e6a2a72c602a2ff6c8a69d6b3b957b3dc9e4c383a5ffdd6d3a",
+  "sha256Android": "75be7f71f9642fada11cd1e2866649efc0c98b52e3a453277e62eea874c2a367"
 }
