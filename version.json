@@ -1,21 +1,21 @@
 {
-  "version": "0.2.1.2",
+  "version": "0.2.1.3",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-30T23:13:00Z",
-  "title": "Kora ERP 2.0 v0.2.1.2 — Protección de Datos en Actualizaciones y Sincronización Segura",
+  "releasedAt": "2026-12-31T01:09:00Z",
+  "title": "Kora ERP 2.0 v0.2.1.3 — Renovación Automática de Enlace en la Nube",
   "changelog": [
-    "Protección total de datos al actualizar en Windows: el asistente omite opciones de borrado durante actualizaciones automáticas y resguarda la empresa y la copia preventiva.",
-    "Validación reforzada contra reinicios desfasados: si tu equipo ya tiene una empresa activa más reciente, la aplicación no la borra ante avisos antiguos de red.",
-    "Diagnóstico y aislamiento mejorados en la sincronización en la nube: identifica permisos o registros rechazados sin bloquear toda la cola y muestra el estado real al sincronizar."
+    "Enlace en la nube renovado: actualiza automáticamente la llave de acceso en todos los equipos que ya venían usando la configuración estándar, sin perder datos ni historial.",
+    "Recuperación inmediata del estado de sincronización: al detectar la nueva llave se limpian los avisos previos de error de autenticación y se restablece la sincronización entre estaciones.",
+    "Se conservan intactas todas las configuraciones personalizadas de conexión manual, los datos de la empresa y el respaldo preventivo."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.2",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.2/Kora-ERP-2.0-v0.2.1.2-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.2/Kora-ERP-2.0-v0.2.1.2.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.3",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.3/Kora-ERP-2.0-v0.2.1.3-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.3/Kora-ERP-2.0-v0.2.1.3.apk",
   "sha256": {
-    "windows": "de907082ee40711e2ee9b19f380ea74042f4de3c171dc9c329c8b2708e185e9b",
-    "android": "0d302d63e95604f519cd2bf5c02c3e4d1c0c23bf4ec95995624e7b816170aacf"
+    "windows": "17393f53ed7cefa4af81326dceaf1eddbe9309c3893331010f2289e35ea15b9a",
+    "android": "d8bc61087b6d712e1d75e33f9391aa36dd18f5bc1015f496c3f9c31959242c7f"
   },
-  "sha256Windows": "de907082ee40711e2ee9b19f380ea74042f4de3c171dc9c329c8b2708e185e9b",
-  "sha256Android": "0d302d63e95604f519cd2bf5c02c3e4d1c0c23bf4ec95995624e7b816170aacf"
+  "sha256Windows": "17393f53ed7cefa4af81326dceaf1eddbe9309c3893331010f2289e35ea15b9a",
+  "sha256Android": "d8bc61087b6d712e1d75e33f9391aa36dd18f5bc1015f496c3f9c31959242c7f"
 }
