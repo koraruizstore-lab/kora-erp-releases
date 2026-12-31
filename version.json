@@ -1,21 +1,21 @@
 {
-  "version": "0.2.1.3",
+  "version": "0.2.1.4",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-31T01:09:00Z",
-  "title": "Kora ERP 2.0 v0.2.1.3 — Renovación Automática de Enlace en la Nube",
+  "releasedAt": "2026-12-31T15:33:00Z",
+  "title": "Kora ERP 2.0 v0.2.1.4 — Transición Segura al Iniciar Sesión",
   "changelog": [
-    "Enlace en la nube renovado: actualiza automáticamente la llave de acceso en todos los equipos que ya venían usando la configuración estándar, sin perder datos ni historial.",
-    "Recuperación inmediata del estado de sincronización: al detectar la nueva llave se limpian los avisos previos de error de autenticación y se restablece la sincronización entre estaciones.",
-    "Se conservan intactas todas las configuraciones personalizadas de conexión manual, los datos de la empresa y el respaldo preventivo."
+    "Corrige un cierre inesperado al abrir el inicio de sesión justo después de recibir los datos de la empresa desde la nube.",
+    "Validación adicional de empresa y sucursal antes de mostrar los diálogos de licencia, autorización y salida.",
+    "Mantiene intactos todos los datos locales, configuraciones y respaldos preventivos."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.3",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.3/Kora-ERP-2.0-v0.2.1.3-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.3/Kora-ERP-2.0-v0.2.1.3.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.4",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.4/Kora-ERP-2.0-v0.2.1.4-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.4/Kora-ERP-2.0-v0.2.1.4.apk",
   "sha256": {
-    "windows": "17393f53ed7cefa4af81326dceaf1eddbe9309c3893331010f2289e35ea15b9a",
-    "android": "d8bc61087b6d712e1d75e33f9391aa36dd18f5bc1015f496c3f9c31959242c7f"
+    "windows": "8cfcd2e1951f5bb39679a96cf0ce0766fd2beadf702eb6f78eb11766d9be8028",
+    "android": "ed2f939a6f05134e22911e8269248121e337b38997be87cf3b6b6791d53a77e4"
   },
-  "sha256Windows": "17393f53ed7cefa4af81326dceaf1eddbe9309c3893331010f2289e35ea15b9a",
-  "sha256Android": "d8bc61087b6d712e1d75e33f9391aa36dd18f5bc1015f496c3f9c31959242c7f"
+  "sha256Windows": "8cfcd2e1951f5bb39679a96cf0ce0766fd2beadf702eb6f78eb11766d9be8028",
+  "sha256Android": "ed2f939a6f05134e22911e8269248121e337b38997be87cf3b6b6791d53a77e4"
 }
