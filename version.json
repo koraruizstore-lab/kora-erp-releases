@@ -1,21 +1,22 @@
 {
-  "version": "0.2.1.4",
+  "version": "0.2.1.5",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2026-12-31T15:33:00Z",
-  "title": "Kora ERP 2.0 v0.2.1.4 — Transición Segura al Iniciar Sesión",
+  "releasedAt": "2027-01-01T16:30:00Z",
+  "title": "Kora ERP 2.0 v0.2.1.5 — Arquitectura Multi-Estación con Relevo Determinístico",
   "changelog": [
-    "Corrige un cierre inesperado al abrir el inicio de sesión justo después de recibir los datos de la empresa desde la nube.",
-    "Validación adicional de empresa y sucursal antes de mostrar los diálogos de licencia, autorización y salida.",
-    "Mantiene intactos todos los datos locales, configuraciones y respaldos preventivos."
+    "Asistente inicial de 2 caminos (Equipo Principal vs Conectar a empresa existente) con prioridad de relevo determinístico (1ª / 2ª / 3ª / Solo cliente) para evitar islas de red local.",
+    "Relevo ordenado automático ante caída del equipo principal, operación continua local y retorno limpio sin pérdida ni sobrescritura de operaciones.",
+    "Unificación del período de evaluación y herencia automática de licencias definitivas en todas las estaciones y teléfonos vinculados a la misma empresa.",
+    "Sincronización y sesión única independientes del reloj local del equipo, evitando cierres o bloqueos por hora desfasada."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.4",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.4/Kora-ERP-2.0-v0.2.1.4-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.4/Kora-ERP-2.0-v0.2.1.4.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.5",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.5/Kora-ERP-2.0-v0.2.1.5-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.5/Kora-ERP-2.0-v0.2.1.5.apk",
   "sha256": {
-    "windows": "8cfcd2e1951f5bb39679a96cf0ce0766fd2beadf702eb6f78eb11766d9be8028",
-    "android": "ed2f939a6f05134e22911e8269248121e337b38997be87cf3b6b6791d53a77e4"
+    "windows": "1fc92e2dc77b6e8a2c946fd9ad6e2a6a28b45c6a4ca54631da97a0d32c53f83f",
+    "android": "6b6f399a0f0740825726c58dea150a677d0f9f4bdedd88a75c6b3f4b43d77108"
   },
-  "sha256Windows": "8cfcd2e1951f5bb39679a96cf0ce0766fd2beadf702eb6f78eb11766d9be8028",
-  "sha256Android": "ed2f939a6f05134e22911e8269248121e337b38997be87cf3b6b6791d53a77e4"
+  "sha256Windows": "1fc92e2dc77b6e8a2c946fd9ad6e2a6a28b45c6a4ca54631da97a0d32c53f83f",
+  "sha256Android": "6b6f399a0f0740825726c58dea150a677d0f9f4bdedd88a75c6b3f4b43d77108"
 }
