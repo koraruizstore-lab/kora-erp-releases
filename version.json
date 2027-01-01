@@ -1,22 +1,22 @@
 {
-  "version": "0.2.2.2",
+  "version": "0.2.2.3",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2027-01-01T22:21:44Z",
-  "title": "Kora ERP 2.0 v0.2.2.2 — Selección manual de rol de estación, reinicio limpio y verificación silenciosa",
+  "releasedAt": "2027-01-01T23:02:37Z",
+  "title": "Kora ERP 2.0 v0.2.2.3 — Estabilidad LAN/SHA-256 y depuración de empresas dadas de baja",
   "changelog": [
-    "Ahora debes elegir manualmente si cada equipo es la PC Principal (Servidor) o una Estación Secundaria (PC adicional, caja o Android). Ningún equipo cambia de rol ni crea empresas por su cuenta.",
-    "El rol queda bloqueado en modo manual por defecto, con opción de promoción manual protegida por PIN de administrador en Topología de Red y relevo automático opcional (opt-in).",
-    "Se endureció el reinicio de sistema completo para limpiar por completo la configuración de red y estación antes de iniciar una empresa nueva sin cruces.",
-    "Los fallos temporales de red al consultar actualizaciones ahora se registran de forma silenciosa como advertencias locales sin interrumpir la operación."
+    "Se eliminó el bucle cada 3 segundos de reconciliación SHA-256 y sincronización LAN: ahora solo la estación autoritativa re-encadena eslabones huérfanos incluyendo la cadena de ancestros hasta génesis, las estaciones secundarias no re-empujan auditoría, y el servidor LAN evita incrementar revisiones ante mutaciones idénticas.",
+    "Se corrigió la poda del outbox local en estaciones secundarias y el seguimiento de mutaciones ya entregadas por LAN en la estación principal para mantener respuestas rápidas sin tráfico redundante.",
+    "El desplegable de Empresa en el Login y la Configuración Inicial ahora filtran estrictamente empresas con deletedAt o activa: false.",
+    "La hidratación y verificación de solo lectura contra Firestore ahora propagan tombstones de empresas dadas de baja hacia Dexie local y LAN sin tocar empresas activas."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.2.2",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.2.2/Kora-ERP-2.0-v0.2.2.2-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.2.2/Kora-ERP-2.0-v0.2.2.2.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.2.3",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.2.3/Kora-ERP-2.0-v0.2.2.3-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.2.3/Kora-ERP-2.0-v0.2.2.3.apk",
   "sha256": {
-    "windows": "ec8d2b5b48bd184f8d19032ad5f9b8a44107924e33be275bd6ce684089c352b3",
-    "android": "3bf7074792a6dca4b2a35b8e01f73aeea84b27c5297a34804f624933bf6b6234"
+    "windows": "9e01df6aa931b9e56f39953c1333d3ccbda4ed196f86eda737d12cc48e28babe",
+    "android": "98b484b52c9be73610411fc1d6bfa3747b8735147f9acd8d9d385107f87396fe"
   },
-  "sha256Windows": "ec8d2b5b48bd184f8d19032ad5f9b8a44107924e33be275bd6ce684089c352b3",
-  "sha256Android": "3bf7074792a6dca4b2a35b8e01f73aeea84b27c5297a34804f624933bf6b6234"
+  "sha256Windows": "9e01df6aa931b9e56f39953c1333d3ccbda4ed196f86eda737d12cc48e28babe",
+  "sha256Android": "98b484b52c9be73610411fc1d6bfa3747b8735147f9acd8d9d385107f87396fe"
 }
