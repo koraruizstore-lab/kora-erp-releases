@@ -1,21 +1,21 @@
 {
-  "version": "0.2.1.8",
+  "version": "0.2.1.9",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2027-01-01T19:15:00Z",
-  "title": "Kora ERP 2.0 v0.2.1.8 — Sucursales en Enlace Inicial y Control de RIF Duplicado",
+  "releasedAt": "2027-01-01T19:56:00Z",
+  "title": "Kora ERP 2.0 v0.2.1.9 — Transición inmediata al Login tras enlazar estación",
   "changelog": [
-    "Corrige la descarga de sucursales al enlazar una estación a una empresa existente y añade respaldo seguro para evitar bloqueos en el asistente inicial.",
-    "Bloquea la creación de empresas duplicadas con el mismo RIF tanto en configuración inicial como en ajustes, dirigiendo a enlazar la empresa existente.",
-    "Muestra el identificador de empresa activo en Configuración de Licencia junto a la fuente del período de evaluación."
+    "Corrige el bloqueo tras pulsar 'Enlazar estación y continuar al Login' para avanzar inmediatamente a la pantalla de inicio de sesión.",
+    "Persiste el enlace de la estación entre cierres y reaperturas de la aplicación, evitando volver a mostrar Configuración Inicial.",
+    "Preselecciona automáticamente la empresa y sucursal enlazadas al abrir la pantalla de inicio de sesión."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.8",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.8/Kora-ERP-2.0-v0.2.1.8-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.8/Kora-ERP-2.0-v0.2.1.8.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.9",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.9/Kora-ERP-2.0-v0.2.1.9-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.9/Kora-ERP-2.0-v0.2.1.9.apk",
   "sha256": {
-    "windows": "68a09fb3ded121ceb94d1899402c56b6182935ddec52f92b49fab188b3114345",
-    "android": "c0ee79388054cb185ce205ca650a9f9f0c888e815424fb4a216340d3bdd2edee"
+    "windows": "6c086672fed3b7b0f91f00e51a5697b11fcf5e42873e5ddb7a6629cbb4461390",
+    "android": "0a1269fd500f898aee1a395f23df4f75d5d0d8b61e929124da07c3a94867d390"
   },
-  "sha256Windows": "68a09fb3ded121ceb94d1899402c56b6182935ddec52f92b49fab188b3114345",
-  "sha256Android": "c0ee79388054cb185ce205ca650a9f9f0c888e815424fb4a216340d3bdd2edee"
+  "sha256Windows": "6c086672fed3b7b0f91f00e51a5697b11fcf5e42873e5ddb7a6629cbb4461390",
+  "sha256Android": "0a1269fd500f898aee1a395f23df4f75d5d0d8b61e929124da07c3a94867d390"
 }
