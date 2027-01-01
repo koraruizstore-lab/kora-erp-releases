@@ -5,10 +5,10 @@
   "releasedAt": "2027-01-01T23:02:37Z",
   "title": "Kora ERP 2.0 v0.2.2.3 — Estabilidad LAN/SHA-256 y depuración de empresas dadas de baja",
   "changelog": [
-    "Se eliminó el bucle cada 3 segundos de reconciliación SHA-256 y sincronización LAN: ahora solo la estación autoritativa re-encadena eslabones huérfanos incluyendo la cadena de ancestros hasta génesis, las estaciones secundarias no re-empujan auditoría, y el servidor LAN evita incrementar revisiones ante mutaciones idénticas.",
-    "Se corrigió la poda del outbox local en estaciones secundarias y el seguimiento de mutaciones ya entregadas por LAN en la estación principal para mantener respuestas rápidas sin tráfico redundante.",
-    "El desplegable de Empresa en el Login y la Configuración Inicial ahora filtran estrictamente empresas con deletedAt o activa: false.",
-    "La hidratación y verificación de solo lectura contra Firestore ahora propagan tombstones de empresas dadas de baja hacia Dexie local y LAN sin tocar empresas activas."
+    "Se eliminó la repetición continua cada 3 segundos de reconciliación de auditoría SHA-256 y sincronización en red local (LAN), manteniendo la integridad completa de la cadena.",
+    "Se optimizó la sincronización entre estaciones principales y secundarias para evitar envíos duplicados y mantener respuestas rápidas.",
+    "El desplegable de Empresa en el inicio de sesión y la configuración inicial ahora excluye automáticamente cualquier empresa dada de baja o inactiva.",
+    "La caché local y la red interna ahora depuran automáticamente empresas archivadas desde la nube sin afectar las empresas activas."
   ],
   "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.2.3",
   "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.2.3/Kora-ERP-2.0-v0.2.2.3-Setup.exe",
