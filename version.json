@@ -1,22 +1,21 @@
 {
-  "version": "0.2.1.6",
+  "version": "0.2.1.7",
   "minRequiredVersion": "0.1.5.0",
   "mandatory": true,
-  "releasedAt": "2027-01-01T17:30:00Z",
-  "title": "Kora ERP 2.0 v0.2.1.6 — Sesión Única Universal y Evaluación Unificada",
+  "releasedAt": "2027-01-01T18:10:00Z",
+  "title": "Kora ERP 2.0 v0.2.1.7 — Lectura Autoritativa de Evaluación en Nube",
   "changelog": [
-    "Activa el listener directo de sesión única en todas las estaciones conectadas a la nube (no solo clientes secundarios) para expulsar sesiones duplicadas de inmediato.",
-    "Desacopla la confirmación en la nube de los tiempos de espera de la red local y evita avanzar el cursor de sincronización cuando una colección no devuelve registros.",
-    "Unifica el cálculo de días de evaluación en todas las estaciones usando la hora autoritativa del servidor y permitiendo sobrescribir anclas locales antiguas.",
-    "Muestra la fuente, fecha de inicio y reloj efectivo en el tooltip de la píldora de evaluación en la barra superior."
+    "Lee directamente del servidor el ancla de evaluación recién creada para evitar fechas locales desfasadas.",
+    "Evita congelar el caché de licencia cuando la consulta en la nube no se completa y valida siempre el identificador de empresa.",
+    "Envía el identificador de empresa al refrescar licencia manualmente y muestra la fuente del ancla (Cloud / LAN / Local)."
   ],
-  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.6",
-  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.6/Kora-ERP-2.0-v0.2.1.6-Setup.exe",
-  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.6/Kora-ERP-2.0-v0.2.1.6.apk",
+  "downloadUrl": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/tag/v0.2.1.7",
+  "downloadUrlWindows": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.7/Kora-ERP-2.0-v0.2.1.7-Setup.exe",
+  "downloadUrlAndroid": "https://github.com/koraruizstore-lab/kora-erp-releases/releases/download/v0.2.1.7/Kora-ERP-2.0-v0.2.1.7.apk",
   "sha256": {
-    "windows": "fe9273cdd261840e6cf203e1be36920b20ef10100352111eb0b793aa27468f81",
-    "android": "877f7388de02c010cb909b7a68853f8c756049eb76f0da91019369f17ab43dfe"
+    "windows": "84f5a86c71c170bf268790458ad12fd19126e6c9d95a365440484ac3c1db160c",
+    "android": "36228cb0e58e257c64c6ae07c92eba339c5bed5055182e1764510de9cb2abf91"
   },
-  "sha256Windows": "fe9273cdd261840e6cf203e1be36920b20ef10100352111eb0b793aa27468f81",
-  "sha256Android": "877f7388de02c010cb909b7a68853f8c756049eb76f0da91019369f17ab43dfe"
+  "sha256Windows": "84f5a86c71c170bf268790458ad12fd19126e6c9d95a365440484ac3c1db160c",
+  "sha256Android": "36228cb0e58e257c64c6ae07c92eba339c5bed5055182e1764510de9cb2abf91"
 }
